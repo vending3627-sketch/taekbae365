@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta name="naver-site-verification" content="0bc5968f970baa0bc8b204a2830436fd9561fe65" />
+  <link rel="canonical" href="https://www.xn--365-h50n604f.com/" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>택배365.com | 영남권 최대 기업택배·계약택배·3PL 집하전문점</title>
+  <meta name="description" content="경북·구미 영남권 최대 택배물 집하전문점 택배365.com. 기업택배, 계약택배, 택배사 변경 상담, 네이버 N도착보장, 3PL 물류대행, 한진택배·CJ대한통운 협력 운영." />
+  
+  <!-- Pretendard & Inter 폰트 로드 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Inter', 'Pretendard', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0B2B6B',
+              navyDark: '#061B47',
+              navyLight: '#163E8C',
+              orange: '#F36F21',
+              orangeHover: '#D95B12',
+              red: '#E11D48',
+              slate: '#F8FAFC'
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -5px rgba(11, 43, 107, 0.08)',
+            'card': '0 20px 40px -15px rgba(11, 43, 107, 0.12)',
+            'orange': '0 10px 25px -5px rgba(243, 111, 33, 0.35)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 커스텀 스크롤바 및 미세 애니메이션 */
+    body {
+      font-family: 'Pretendard', 'Inter', sans-serif;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.15); opacity: 0; }
+      100% { transform: scale(1.15); opacity: 0; }
+    }
+
+    .animate-float {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid #F36F21;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* 히어로 배경 그리드 패턴 */
+    .bg-logistics-pattern {
+      background-color: #061B47;
+      background-image: 
+        radial-gradient(circle at 80% 20%, rgba(243, 111, 33, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(22, 62, 140, 0.55) 0%, transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+    }
+  </style>
+</head>
+<body class="bg-white antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. 상단 고정 네비게이션 (Sticky Header)                                  -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+    <!-- 최상단 긴급/제휴 안내 띠 배너 -->
+    <div class="bg-brand-navy text-white text-xs py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 font-medium">
+          <span class="inline-flex items-center px-2 py-0.5 rounded bg-brand-orange text-white font-bold text-[11px]">영남권 최대</span>
+          <span>경북·구미 기업택배·계약택배 집하전문점 | <strong class="text-amber-300">한진택배 · CJ대한통운 협력 운영</strong></span>
+        </div>
+        <div class="hidden md:flex items-center gap-4 text-slate-200">
+          <span>운영시간: AM 10:00 ~ PM 6:00 (개인집하 접수)</span>
+          <span class="text-slate-400">|</span>
+          <span class="font-semibold text-white">대표 남영준</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 메인 네비게이션 바 -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3">
+        <!-- 커스텀 SVG 브랜드 로고 -->
+        <a href="#" class="flex items-center gap-2.5 group focus:outline-none" aria-label="택배365.com 홈으로 이동">
+          <svg class="w-44 sm:w-52 h-auto transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 360 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 속도감 스피드 라인 -->
+            <rect x="18" y="25" width="44" height="6.5" rx="3.25" fill="#0B2B6B"/>
+            <rect x="4" y="37" width="54" height="6.5" rx="3.25" fill="#F36F21"/>
+            <rect x="14" y="49" width="42" height="6.5" rx="3.25" fill="#0B2B6B"/>
+            <rect x="28" y="61" width="26" height="6.5" rx="3.25" fill="#0B2B6B"/>
+            
+            <!-- 3D 택배 박스 아이콘 -->
+            <g transform="translate(64, 14)">
+              <!-- 상단면 -->
+              <path d="M36 4L68 17L36 31L4 17L36 4Z" fill="#0B2B6B"/>
+              <!-- 상단 테이프 라인 -->
+              <path d="M22 10L54 23.5L47 26.5L15 13L22 10Z" fill="#FFFFFF"/>
+              <!-- 좌측면 -->
+              <path d="M3 20L34 33.5V62L3 47V20Z" fill="#0B2B6B"/>
+              <!-- 좌측 테이프 꺾임 -->
+              <path d="M15 25.2L22 28.2V38L15 35V25.2Z" fill="#FFFFFF"/>
+              <!-- 우측면 -->
+              <path d="M37 33.5L69 20V47L37 62V33.5Z" fill="#0B2B6B"/>
+            </g>
+
+            <!-- 주황색 회전 화살표 궤도 -->
+            <path d="M88 16C112 2 146 8 156 30L164 26L154 44L137 35L145 31C137 15 112 10 88 16Z" fill="#F36F21"/>
+            <path d="M66 56C72 78 118 82 152 60C160 54 164 46 164 40C166 52 162 64 150 72C116 93 66 86 66 56Z" fill="#F36F21"/>
+
+            <!-- 365 뱃지 텍스트 (우측 상자 옆) -->
+            <rect x="115" y="42" width="46" height="22" rx="6" fill="#FFFFFF"/>
+            <text x="118" y="59" font-family="Inter, sans-serif" font-weight="900" font-style="italic" font-size="20" fill="#0B2B6B" letter-spacing="-0.5">365</text>
+
+            <!-- 메인 워드마크: 택배365.com -->
+            <text x="12" y="104" font-family="Pretendard, sans-serif" font-weight="900" font-style="italic" font-size="34" fill="#0B2B6B" letter-spacing="-1">택배</text>
+            <text x="77" y="104" font-family="Inter, sans-serif" font-weight="900" font-style="italic" font-size="37" fill="#F36F21" letter-spacing="-1.5">365</text>
+            <text x="148" y="104" font-family="Inter, sans-serif" font-weight="800" font-style="italic" font-size="30" fill="#0B2B6B" letter-spacing="-0.5">.com</text>
+          </svg>
+        </a>
+
+        <!-- 데스크톱 내비게이션 메뉴 -->
+        <nav class="hidden lg:flex items-center gap-8 font-bold text-[15px] text-slate-700">
+          <a href="#about" class="hover:text-brand-orange transition-colors py-2">회사소개</a>
+          <a href="#services" class="hover:text-brand-orange transition-colors py-2">핵심서비스</a>
+          <a href="#system" class="hover:text-brand-orange transition-colors py-2">365 특화시스템</a>
+          <a href="#consult" class="hover:text-brand-orange transition-colors py-2">견적·계약상담</a>
+          <a href="#location" class="hover:text-brand-orange transition-colors py-2">오시는 길</a>
+        </nav>
+
+        <!-- 원클릭 전화상담 & 빠른문의 CTA -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="tel:054-465-3650" class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-navy font-extrabold text-sm transition-all">
+            <svg class="w-4 h-4 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <span>054-465-3650</span>
+          </a>
+          <a href="tel:010-8577-3330" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-sm shadow-orange transition-all">
+            <span>직통 010-8577-3330</span>
+          </a>
+        </div>
+
+        <!-- 모바일 햄버거 메뉴 버튼 -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-brand-navy hover:bg-slate-100 focus:outline-none" aria-label="메뉴 열기">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 모바일 드롭다운 메뉴 -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 shadow-xl">
+      <div class="flex flex-col space-y-2 font-bold text-slate-800">
+        <a href="#about" class="mobile-link px-4 py-3 rounded-xl hover:bg-slate-50 hover:text-brand-orange">회사소개</a>
+        <a href="#services" class="mobile-link px-4 py-3 rounded-xl hover:bg-slate-50 hover:text-brand-orange">핵심서비스</a>
+        <a href="#system" class="mobile-link px-4 py-3 rounded-xl hover:bg-slate-50 hover:text-brand-orange">365 특화시스템</a>
+        <a href="#consult" class="mobile-link px-4 py-3 rounded-xl hover:bg-slate-50 hover:text-brand-orange">견적·계약상담</a>
+        <a href="#location" class="mobile-link px-4 py-3 rounded-xl hover:bg-slate-50 hover:text-brand-orange">오시는 길</a>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5 mt-4 pt-4 border-t border-slate-100">
+        <a href="tel:054-465-3650" class="flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl bg-brand-navy text-white font-bold text-sm">
+          <span>C.S 054-465-3650</span>
+        </a>
+        <a href="tel:010-8577-3330" class="flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl bg-brand-orange text-white font-bold text-sm">
+          <span>직통 010-8577-3330</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. 히어로 섹션 (Hero Section)                                          -->
+  <!-- ===================================================================== -->
+  <section id="about" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-logistics-pattern text-white overflow-hidden">
+    <!-- 우측 장식용 원형 글로우 -->
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-brand-orange/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute left-1/3 bottom-0 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- 좌측 메인 카피 & CTA -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-orange animate-ping"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-wide text-amber-300">브랜드의 가치는 사람입니다</span>
+            <span class="text-white/40">|</span>
+            <span class="text-xs sm:text-sm font-semibold text-white">경북·구미 영남권 최대 집하전문점</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black leading-[1.18] tracking-tight">
+            영남권 최대 기업택배·집하<br class="hidden sm:inline" />
+            전문 파트너, <span class="text-brand-orange italic">택배365.com</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
+            <strong class="text-white font-bold">한진택배 · CJ대한통운 협력 운영</strong>을 기반으로 기업 물성·규격에 맞춘 최적 운임 개발부터
+            <span class="text-amber-300 font-bold">네이버 N도착보장 · 당일발송 · 전담 CS 1:1 매칭 관리</span>까지
+            고객사의 물류 경쟁력을 완성합니다.
+          </p>
+
+          <!-- 핵심 신뢰 태그 -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+            <span class="px-3.5 py-1.5 rounded-lg bg-white/10 text-xs sm:text-sm font-bold text-white border border-white/10">#기업택배전문점</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white/10 text-xs sm:text-sm font-bold text-white border border-white/10">#택배계약전담점</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white/10 text-xs sm:text-sm font-bold text-white border border-white/10">#택배사변경상담</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-white/10 text-xs sm:text-sm font-bold text-white border border-white/10">#신규창업·3PL</span>
+          </div>
+
+          <!-- CTA 버튼 그룹 -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-3">
+            <a href="#consult" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-base sm:text-lg shadow-orange transition-all transform hover:-translate-y-0.5">
+              <span>맞춤 운임·계약 빠른 견적 신청</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="tel:010-8577-3330" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white text-brand-navy hover:bg-slate-100 font-extrabold text-base sm:text-lg shadow-lg transition-all">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <span>010-8577-3330 즉시 상담</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 우측 비주얼 카드 (원형 엠블럼 SVG + 물류 현장 요약 대시보드) -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-white text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/20">
+            <!-- 상단 슬로건 리본 -->
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+              <div>
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-wider">LOGISTICS PARTNER</span>
+                <h2 class="text-lg sm:text-xl font-black text-brand-navy mt-0.5">택배 365 기업고객집하</h2>
+              </div>
+              <!-- 커스텀 원형 엠블럼 SVG ("브랜드의 가치는 사람입니다 / 택배 365 기업고객집하") -->
+              <svg class="w-20 h-20 sm:w-24 sm:h-24 flex-shrink-0 animate-float" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="택배365 원형 공식 엠블럼">
+                <circle cx="110" cy="110" r="106" fill="#0B2B6B"/>
+                <circle cx="110" cy="110" r="70" fill="#FFFFFF"/>
+                <!-- 원형 곡선 텍스트 경로 정의 -->
+                <defs>
+                  <path id="topArc" d="M 28,110 A 82,82 0 1,1 192,110" />
+                  <path id="bottomArc" d="M 22,114 A 88,88 0 0,0 198,114" />
+                </defs>
+                <text fill="#FFFFFF" font-size="14.5" font-weight="800" letter-spacing="1.2">
+                  <textPath href="#topArc" startOffset="50%" text-anchor="middle">브랜드의 가치는 사람입니다</textPath>
+                </text>
+                <text fill="#FFFFFF" stroke="#E11D48" stroke-width="0.6" font-size="14" font-weight="900" letter-spacing="0.8">
+                  <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">택배 365 기업고객집하</textPath>
+                </text>
+                <!-- 중앙 365 다이내믹 심볼 -->
+                <circle cx="110" cy="110" r="56" stroke="#0F172A" stroke-width="5" stroke-dasharray="130 45"/>
+                <text x="63" y="108" font-family="Inter, sans-serif" font-weight="900" font-size="44" fill="#0F172A">3</text>
+                <text x="93" y="128" font-family="Inter, sans-serif" font-weight="900" font-size="44" fill="#0F172A">6</text>
+                <text x="123" y="148" font-family="Inter, sans-serif" font-weight="900" font-size="44" fill="#0F172A">5</text>
+                <!-- 하단 레드 포인트 부채꼴 -->
+                <path d="M90 124 L98 134 L86 142 Z" fill="#E11D48"/>
+                <path d="M103 128 L112 128 L110 144 L100 143 Z" fill="#E11D48"/>
+                <path d="M116 127 L125 122 L131 136 L119 142 Z" fill="#E11D48"/>
+              </svg>
+            </div>
+
+            <!-- 핵심 운영 현황 리스트 -->
+            <div class="space-y-3.5">
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center font-black text-sm flex-shrink-0">01</div>
+                <div>
+                  <h3 class="font-extrabold text-brand-navy text-sm sm:text-base">최대동선 팀별 전담 수거 시스템</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">전용 탑차·지게차 완비, 365일 안정적이고 신속한 출고 지원</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="w-10 h-10 rounded-xl bg-brand-orange text-white flex items-center justify-center font-black text-sm flex-shrink-0">02</div>
+                <div>
+                  <h3 class="font-extrabold text-brand-navy text-sm sm:text-base">네이버 N도착보장 & 당일발송/배송</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">이커머스·쇼핑몰 셀러를 위한 도착보장 배송관리 최우선 적용</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="w-10 h-10 rounded-xl bg-brand-red text-white flex items-center justify-center font-black text-sm flex-shrink-0">03</div>
+                <div>
+                  <h3 class="font-extrabold text-brand-navy text-sm sm:text-base">영업부 + CS관리 + 도착보장 1:1 매칭</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">고객사별 전담 매니저 배정으로 오배송·파손·반품 즉시 대응</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 하단 직통 연락처 요약 -->
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs sm:text-sm">
+              <span class="font-bold text-slate-500">대표 직통 상담</span>
+              <a href="tel:010-8577-3330" class="font-black text-brand-orange text-base sm:text-lg hover:underline">010-8577-3330</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. 핵심 경쟁력 & 수치 배너 (Core Metrics Banner)                         -->
+  <!-- ===================================================================== -->
+  <section class="relative -mt-8 z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl shadow-card border border-slate-100 p-6 sm:p-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 divide-y sm:divide-y-0 sm:divide-x divide-slate-100">
+        <div class="text-center pt-2 sm:pt-0">
+          <p class="text-xs font-extrabold text-brand-orange uppercase tracking-wider mb-1">영남권 거점 파워</p>
+          <p class="text-2xl sm:text-3xl font-black text-brand-navy">경북·구미 최대</p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 font-medium">대규모 집하센터 및 전용 차량 보유</p>
+        </div>
+        <div class="text-center pt-4 sm:pt-0 sm:pl-6">
+          <p class="text-xs font-extrabold text-brand-orange uppercase tracking-wider mb-1">연중무휴 수거 운영</p>
+          <p class="text-2xl sm:text-3xl font-black text-brand-navy">365일 가동</p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 font-medium">최대동선 팀별 전담 수거 시스템</p>
+        </div>
+        <div class="text-center pt-4 lg:pt-0 lg:pl-6">
+          <p class="text-xs font-extrabold text-brand-orange uppercase tracking-wider mb-1">전담 케어 시스템</p>
+          <p class="text-2xl sm:text-3xl font-black text-brand-navy">3중 1:1 매칭</p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 font-medium">영업부 + CS관리 + 도착보장관리</p>
+        </div>
+        <div class="text-center pt-4 lg:pt-0 lg:pl-6">
+          <p class="text-xs font-extrabold text-brand-orange uppercase tracking-wider mb-1">메이저 물류망 제휴</p>
+          <p class="text-2xl sm:text-3xl font-black text-brand-navy">한진 · CJ대한통운</p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 font-medium">물성·규격별 최적 운임 및 노선 매칭</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. 주요 서비스 안내 (6대 핵심 서비스 카드 그리드)                         -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-20 lg:py-28 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- 섹션 헤더 -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-navy/10 text-brand-navy font-extrabold text-xs sm:text-sm mb-3">CORE SERVICES</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-brand-navy tracking-tight">
+          기업 성장과 발송 효율을 높이는<br class="sm:hidden" /> <span class="text-brand-orange">6대 전담 물류 솔루션</span>
+        </h2>
+        <p class="mt-3.5 text-slate-600 text-sm sm:text-base font-medium">
+          "순간의 선택이 고객사의 10년을 좌우합니다."<br class="hidden sm:inline" />
+          단순 배송을 넘어 고객사의 발송 업무 전체를 체계적으로 위탁 관리해 드립니다.
+        </p>
+      </div>
+
+      <!-- 6대 카드 그리드 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- 카드 1 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">01</span>
+              <h3 class="text-xl font-black text-brand-navy">기업택배·계약택배 전담</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              법인·제조공장·도소매 기업의 정기 발송 물량을 전담 계약하여 안정적인 일일 상차와 합리적인 기업 우대 단가를 제공합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>한진택배 · CJ대한통운 공식 협력</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+        <!-- 카드 2 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">02</span>
+              <h3 class="text-xl font-black text-brand-navy">택배사 변경 맞춤 컨설팅</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              기존 택배사의 수거 지연, 잦은 파손·분실, 소통 부재로 어려움을 겪고 계신가요? 출고 공백 없는 원스톱 택배사 전환을 지원합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>무공백 빠른 전환 & 송장 프로그램 세팅</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+        <!-- 카드 3 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">03</span>
+              <h3 class="text-xl font-black text-brand-navy">쇼핑몰 택배 & 네이버 N도착보장</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              스마트스토어·쿠팡·자사몰 셀러를 위한 네이버 N도착보장 기준 준수, 당일 발송 및 당일 배송 트래킹을 집중 관리합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>이커머스 마감시간 최적화 수거</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+        <!-- 카드 4 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">04</span>
+              <h3 class="text-xl font-black text-brand-navy">신규창업 & 3PL 물류 위탁관리</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              초기 창업자 및 공간·인력이 부족한 기업을 위해 보관, 피킹, 포장, 출고, 반품 검수까지 3PL 발송업무 일체를 위탁 관리합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>소량 창업자부터 대량 3PL까지</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+        <!-- 카드 5 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">05</span>
+              <h3 class="text-xl font-black text-brand-navy">대형화물·택배물류이동</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              윙바디 대형 트럭, 다수의 1톤 탑차 및 지게차 인프라를 바탕으로 대량 파렛트 물류이동 및 공단 정기 간선 상차를 완벽 수행합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>구미공단·영남권 전역 신속 배차</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+        <!-- 카드 6 -->
+        <div class="group bg-white rounded-3xl p-7 shadow-soft hover:shadow-card border border-slate-100 hover:border-brand-orange/40 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-extrabold text-brand-orange">06</span>
+              <h3 class="text-xl font-black text-brand-navy">맞춤형 운임 개발 (물성·규격별)</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              획일화된 단가가 아닌 상품의 무게, 부피, 파손 위험도, 월 출고 패턴을 정밀 진단하여 물류비를 절감하는 맞춤 요율표를 설계합니다.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-navy">
+            <span>극소형부터 중대형·이형화물 특화</span>
+            <a href="#consult" class="text-brand-orange hover:underline">상담신청 →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. 왜 택배365.com인가? (차별화 4단계 프로세스 & 특화 시스템)               -->
+  <!-- ===================================================================== -->
+  <section id="system" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- 상단 타이틀 & 3중 케어 강조 배너 -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-brand-orange/15 text-brand-orange font-extrabold text-xs sm:text-sm mb-3">WHY 택배365.com</span>
+          <h2 class="text-2xl sm:text-4xl font-black text-brand-navy tracking-tight">
+            영업부 + CS관리 + 도착보장관리<br />
+            <span class="text-brand-orange">전담 부서 1:1 매칭 시스템</span>
+          </h2>
+        </div>
+        <p class="text-slate-600 text-sm sm:text-base max-w-md font-medium leading-relaxed">
+          기사님 개인에게만 의존하는 일반 영업소와 다릅니다. 체계적인 팀 단위 조직 운영으로 발송부터 고객 수령까지 빈틈없이 책임집니다.
+        </p>
+      </div>
+
+      <!-- 4단계 차별화 프로세스 -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- STEP 1 -->
+        <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-lg bg-brand-navy text-white font-display font-black text-xs">STEP 01</span>
+            <span class="w-8 h-8 rounded-full bg-brand-orange/15 text-brand-orange flex items-center justify-center font-bold">1</span>
+          </div>
+          <h3 class="text-lg font-black text-brand-navy mb-2.5">1:1 전담 부서 배정</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            계약과 동시에 영업부·CS관리팀·도착보장배송관리 전담 담당자가 1:1로 배정되어 전용 핫라인을 구축합니다.
+          </p>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-lg bg-brand-navy text-white font-display font-black text-xs">STEP 02</span>
+            <span class="w-8 h-8 rounded-full bg-brand-orange/15 text-brand-orange flex items-center justify-center font-bold">2</span>
+          </div>
+          <h3 class="text-lg font-black text-brand-navy mb-2.5">물성·규격 분석 & 운임 설계</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            취급 품목의 규격, 중량, 월 출고량을 정밀 진단하여 한진·CJ대한통운 중 가장 유리한 최적 운임을 개발합니다.
+          </p>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="relative bg-slate-50 rounded-3xl p-7 border border-slate-200/80">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-lg bg-brand-navy text-white font-display font-black text-xs">STEP 03</span>
+            <span class="w-8 h-8 rounded-full bg-brand-orange/15 text-brand-orange flex items-center justify-center font-bold">3</span>
+          </div>
+          <h3 class="text-lg font-black text-brand-navy mb-2.5">최대동선 팀별 신속 수거</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            365일 가동되는 권역별 전담 수거팀이 정해진 마감 시간에 맞춰 신속·정확하게 집하 및 상차를 진행합니다.
+          </p>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="relative bg-brand-navy text-white rounded-3xl p-7 shadow-card">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-lg bg-brand-orange text-white font-display font-black text-xs">STEP 04</span>
+            <span class="w-8 h-8 rounded-full bg-white/15 text-amber-300 flex items-center justify-center font-bold">4</span>
+          </div>
+          <h3 class="text-lg font-black text-white mb-2.5">실시간 CS & 도착보장 관리</h3>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            네이버 N도착보장 준수율 모니터링, 당일발송 트래킹, 반품·사고 클레임까지 전담팀이 선제적으로 해결합니다.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- 하단 현장 인프라 & 신뢰 배너 -->
+      <div class="mt-12 bg-gradient-to-r from-brand-navy to-brand-navyLight rounded-3xl p-7 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="space-y-2 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-bold">
+            <span>경북·구미 집하센터 & 고객 상담실 상시 운영</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-black">
+            개인 소량 집하부터 월 수만 건 기업 물량까지 언제든 환영합니다
+          </h3>
+          <p class="text-sm text-slate-200">
+            방문 접수 및 대면 상담 가능 (경상북도 구미시 상모로9길 28, 1층 / AM 10:00 ~ PM 6:00)
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3 flex-shrink-0">
+          <a href="#consult" class="px-6 py-3.5 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-sm sm:text-base shadow-orange transition-all">
+            온라인 견적 문의하기
+          </a>
+          <a href="#location" class="px-6 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-extrabold text-sm sm:text-base backdrop-blur-sm transition-all">
+            오시는 길 확인
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. 간이 물량·운임 컨설팅 & 온라인 계약/택배사변경 상담 폼                   -->
+  <!-- ===================================================================== -->
+  <section id="consult" class="py-20 lg:py-28 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-orange/15 text-brand-orange font-extrabold text-xs sm:text-sm mb-3">QUICK CONSULTING</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-brand-navy tracking-tight">
+          맞춤 운임 진단 & 계약·택배사변경 상담
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base font-medium">
+          업체 정보와 예상 물량을 남겨주시면 전담 영업팀에서 물성·규격에 맞춘 최적 제안서로 빠르게 연락드립니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- 좌측: 온라인 상담 신청 폼 (7컬럼) -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-card border border-slate-100">
+          <form id="consult-form" class="space-y-6" novalidate>
+            
+            <!-- 1행: 업체명 & 담당자 연락처 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="companyName" class="block text-sm font-extrabold text-brand-navy mb-2">
+                  업체명 / 성함 <span class="text-brand-red">*</span>
+                </label>
+                <input type="text" id="companyName" name="companyName" required placeholder="예: (주)구미물류 / 홍길동"
+                  class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium transition-all" />
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-extrabold text-brand-navy mb-2">
+                  담당자 연락처 <span class="text-brand-red">*</span>
+                </label>
+                <input type="tel" id="phone" name="phone" required placeholder="예: 010-1234-5678"
+                  class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium transition-all" />
+              </div>
+            </div>
+
+            <!-- 2행: 월 예상 발송량 선택 -->
+            <div>
+              <label class="block text-sm font-extrabold text-brand-navy mb-2.5">
+                월 예상 발송량 <span class="text-brand-red">*</span>
+              </label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="monthlyVolume" value="100건 미만" class="peer sr-only" checked />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-navy peer-checked:text-white peer-checked:border-brand-navy transition-all">
+                    100건 미만
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="monthlyVolume" value="100~500건" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-navy peer-checked:text-white peer-checked:border-brand-navy transition-all">
+                    100~500건
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="monthlyVolume" value="500~2,000건" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-navy peer-checked:text-white peer-checked:border-brand-navy transition-all">
+                    500~2,000건
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="monthlyVolume" value="2,000건 이상" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-navy peer-checked:text-white peer-checked:border-brand-navy transition-all">
+                    2,000건 이상
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- 3행: 주요 취급 품목 규격 -->
+            <div>
+              <label class="block text-sm font-extrabold text-brand-navy mb-2.5">
+                주요 취급 품목 규격 <span class="text-brand-red">*</span>
+              </label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="itemSize" value="소형 (극소/소)" class="peer sr-only" checked />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-orange peer-checked:text-white peer-checked:border-brand-orange transition-all">
+                    소형 (극소/소)
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="itemSize" value="중형 일반박스" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-orange peer-checked:text-white peer-checked:border-brand-orange transition-all">
+                    중형 일반박스
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="itemSize" value="대형·중량물" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-orange peer-checked:text-white peer-checked:border-brand-orange transition-all">
+                    대형·중량물
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="itemSize" value="이형화물·혼합" class="peer sr-only" />
+                  <div class="text-center py-3 px-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-brand-orange peer-checked:text-white peer-checked:border-brand-orange transition-all">
+                    이형화물·혼합
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- 4행: 희망 서비스 선택 -->
+            <div>
+              <label for="serviceType" class="block text-sm font-extrabold text-brand-navy mb-2">
+                희망 서비스 선택 <span class="text-brand-red">*</span>
+              </label>
+              <select id="serviceType" name="serviceType"
+                class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-bold text-slate-800 transition-all">
+                <option value="신규 계약택배 (기업·법인)">신규 계약택배 (기업·법인 맞춤 운임)</option>
+                <option value="택배사 변경 상담">택배사 변경 상담 (한진택배 / CJ대한통운 전환)</option>
+                <option value="쇼핑몰 / 네이버 N도착보장">쇼핑몰 택배 / 네이버 N도착보장 · 당일발송</option>
+                <option value="신규창업 / 3PL 물류대행">신규창업 / 3PL 창고보관 및 발송 위탁</option>
+                <option value="개인 / 소량 집하 접수">개인 / 소량 집하 접수 문의</option>
+              </select>
+            </div>
+
+            <!-- 5행: 추가 문의사항 -->
+            <div>
+              <label for="memo" class="block text-sm font-extrabold text-brand-navy mb-2">
+                취급 상품 및 요청사항 (선택)
+              </label>
+              <textarea id="memo" name="memo" rows="3" placeholder="취급하시는 품목(예: 공산품, 식품, 의류, 부품 등)이나 희망 수거 시간대를 적어주시면 더 정확한 안내가 가능합니다."
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium transition-all"></textarea>
+            </div>
+
+            <!-- 개인정보 동의 -->
+            <label class="flex items-start gap-2 text-xs text-slate-600 cursor-pointer">
+              <input type="checkbox" id="agree" class="mt-0.5 w-4 h-4" />
+              <span><strong>[필수] 개인정보 수집·이용 동의</strong><br/>항목: 업체명/성함, 연락처, 상담 내용 · 목적: 상담 및 견적 안내 · 보유기간: 접수일로부터 1년 · 동의하지 않을 수 있으며, 이 경우 온라인 접수가 제한됩니다.</span>
+            </label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+
+            <!-- 제출 버튼 -->
+            <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-black text-base sm:text-lg shadow-orange transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <span>무료 맞춤 운임·계약 상담 접수하기</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- 우측: 원터치 전화 연결 & 즉시 상담 안내 카드 (5컬럼) -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- 직통 전화 연결 카드 -->
+          <div class="bg-brand-navy text-white rounded-3xl p-7 sm:p-8 shadow-card relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-40 h-40 rounded-full bg-brand-orange/20 blur-2xl"></div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-brand-orange text-white text-xs font-extrabold mb-3">DIRECT HOTLINE</span>
+            <h3 class="text-xl sm:text-2xl font-black mb-2">급한 발송·계약 문의는<br />전화가 가장 빠릅니다!</h3>
+            <p class="text-slate-300 text-sm mb-6">
+              남영준 대표 및 전담 C.S 팀이 직접 친절하게 상담해 드립니다.
+            </p>
+
+            <div class="space-y-3 relative z-10">
+              <a href="tel:010-8577-3330" class="flex items-center justify-between p-4 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white transition-all shadow-lg group">
+                <div>
+                  <span class="block text-xs font-bold text-amber-100">대표 직통 / 모바일 빠른상담</span>
+                  <span class="text-xl sm:text-2xl font-display font-black tracking-tight">010-8577-3330</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                  </svg>
+                </div>
+              </a>
+
+              <a href="tel:054-465-3650" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white transition-all group">
+                <div>
+                  <span class="block text-xs font-bold text-slate-300">C.S 고객센터 / 집하 접수</span>
+                  <span class="text-xl sm:text-2xl font-display font-black tracking-tight">054-465-3650</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6 text-amber-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+                  </svg>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 문자/카카오톡 상담 안내 & 번호 복사 카드 -->
+          <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft">
+            <h4 class="text-lg font-black text-brand-navy mb-2">문자 · 카카오톡 간편 상담 안내</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              통화가 어려우신 경우 <strong class="text-brand-navy">010-8577-3330</strong> 번호를 저장하신 후 카카오톡 친구 추가 또는 문자 메시지로 <span class="text-brand-orange font-bold">[업체명 / 월물량 / 지역]</span>을 보내주시면 즉시 확인 후 회신드립니다.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <a href="sms:010-8577-3330?body=[택배365.com%20상담문의]%20업체명:%20/%20월예상물량:%20/%20지역:" class="flex-1 py-3 px-4 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-extrabold text-sm text-center transition-colors">
+                문자 메시지 바로 보내기
+              </a>
+              <button type="button" id="copy-phone-btn" class="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-navy font-extrabold text-sm transition-colors">
+                번호 복사하기
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. 오시는 길 & 운영 안내 + 대표 인사말 (Location & CEO Message)         -->
+  <!-- ===================================================================== -->
+  <section id="location" class="py-20 lg:py-28 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+        
+        <!-- 좌측: 대표 인사말 & 운영 안내 -->
+        <div class="lg:col-span-6 flex flex-col justify-between bg-slate-50 rounded-3xl p-7 sm:p-10 border border-slate-200/70">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-navy text-white font-extrabold text-xs mb-4">GREETING & INFO</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-brand-navy leading-snug mb-4">
+              "브랜드의 가치는 사람입니다.<br />
+              고객사의 물류 성공이 곧 우리의 자부심입니다."
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              안녕하십니까, 영남권 최대 택배물 집하전문점 <strong class="text-brand-navy">택배365.com</strong> 대표 <strong class="text-brand-navy">남영준</strong>입니다.<br /><br />
+              빠르게 변화하는 유통·이커머스 시장에서 안정적인 택배 출고와 정확한 배송 관리는 기업 경쟁력의 핵심입니다. 택배365.com은 단순한 수거 대행을 넘어 영업부·CS관리·도착보장배송관리 전담 조직이 고객사와 함께 호흡하며 최상의 물류 서비스를 약속드립니다.
+            </p>
+          </div>
+
+          <div class="pt-6 border-t border-slate-200 space-y-3 text-sm">
+            <div class="flex items-start gap-3">
+              <span class="font-extrabold text-brand-navy w-24 flex-shrink-0">사업장 주소</span>
+              <span class="text-slate-700 font-semibold">경상북도 구미시 상모로9길 28, 1층 (택배365.com)</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="font-extrabold text-brand-navy w-24 flex-shrink-0">운영 시간</span>
+              <span class="text-slate-700 font-semibold">AM 10:00 ~ PM 6:00 (개인집하 접수 및 방문 상담)</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="font-extrabold text-brand-navy w-24 flex-shrink-0">협력 택배사</span>
+              <span class="text-brand-orange font-extrabold">한진택배 / CJ대한통운 협력 운영</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="font-extrabold text-brand-navy w-24 flex-shrink-0">대표 / 문의</span>
+              <span class="text-slate-700 font-semibold">대표 남영준 | C.S 054-465-3650 | 직통 010-8577-3330</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 우측: 오시는 길 약도 비주얼 & 지도 바로가기 -->
+        <div class="lg:col-span-6 bg-brand-navy rounded-3xl p-7 sm:p-10 text-white flex flex-col justify-between shadow-card relative overflow-hidden">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <span class="text-xs font-extrabold text-amber-300 uppercase tracking-wider">LOCATION MAP</span>
+                <h3 class="text-2xl font-black mt-1">오시는 길 안내</h3>
+              </div>
+              <button type="button" id="copy-address-btn" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold transition-colors">
+                주소 복사
+              </button>
+            </div>
+
+            <!-- 깔끔한 벡터 스타일 약도 카드 -->
+            <div class="bg-white rounded-2xl p-5 text-slate-800 shadow-inner mb-6">
+              <svg class="w-full h-56 sm:h-64 rounded-xl bg-slate-100" viewBox="0 0 500 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="경상북도 구미시 상모로9길 28 약도">
+                <!-- 배경 블록 -->
+                <rect width="500" height="260" fill="#F1F5F9"/>
+                <!-- 공원/녹지 표현 -->
+                <rect x="20" y="20" width="120" height="75" rx="12" fill="#DCFCE7"/>
+                <text x="80" y="62" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">상모·사곡 생활권</text>
+                
+                <!-- 주요 도로 (상모로) -->
+                <path d="M0 165 H500" stroke="#CBD5E1" stroke-width="22"/>
+                <path d="M0 165 H500" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8"/>
+                <text x="90" y="169" font-size="11" font-weight="800" fill="#475569">상모로 방면</text>
+                <text x="415" y="169" font-size="11" font-weight="800" fill="#475569">구미국가산단 방면</text>
+
+                <!-- 세로 도로 (상모로9길) -->
+                <path d="M265 0 V260" stroke="#CBD5E1" stroke-width="18"/>
+                <path d="M265 0 V260" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8 8"/>
+                <text x="248" y="45" font-size="11" font-weight="800" fill="#475569" transform="rotate(-90 248 45)">상모로9길</text>
+
+                <!-- 목적지 핀 마커: 택배365.com -->
+                <g transform="translate(285, 58)">
+                  <rect x="0" y="0" width="185" height="74" rx="14" fill="#0B2B6B" stroke="#F36F21" stroke-width="3"/>
+                  <circle cx="24" cy="26" r="10" fill="#F36F21"/>
+                  <circle cx="24" cy="26" r="4" fill="#FFFFFF"/>
+                  <text x="42" y="30" font-size="15" font-weight="900" fill="#FFFFFF">택배365.com</text>
+                  <text x="16" y="52" font-size="11.5" font-weight="600" fill="#FDE68A">구미시 상모로9길 28, 1층</text>
+                </g>
+                <!-- 핀 연결선 -->
+                <circle cx="265" cy="110" r="7" fill="#E11D48" stroke="#FFFFFF" stroke-width="2.5"/>
+                <path d="M272 110 H285" stroke="#E11D48" stroke-width="2.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- 외부 지도 앱 바로가기 버튼 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%83%81%EB%AA%A8%EB%A1%9C9%EA%B8%B8%2028" target="_blank" rel="noopener noreferrer"
+              class="py-3.5 px-4 rounded-2xl bg-[#03C75A] hover:opacity-95 text-white font-extrabold text-sm text-center shadow-md transition-all">
+              네이버 지도로 길찾기
+            </a>
+            <a href="https://map.kakao.com/link/search/경상북도 구미시 상모로9길 28" target="_blank" rel="noopener noreferrer"
+              class="py-3.5 px-4 rounded-2xl bg-[#FEE500] hover:opacity-95 text-slate-900 font-extrabold text-sm text-center shadow-md transition-all">
+              카카오맵으로 길찾기
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. 푸터 (Footer)                                                      -->
+  <!-- ===================================================================== -->
+  <footer class="bg-brand-navyDark text-slate-300 pt-14 pb-24 lg:pb-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+        
+        <!-- 화이트 톤 SVG 로고 & 슬로건 -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <span class="text-2xl sm:text-3xl font-black italic tracking-tight text-white">
+              택배<span class="text-brand-orange">365</span>.com
+            </span>
+            <span class="px-2.5 py-0.5 rounded bg-white/10 text-xs font-bold text-amber-300">영남권 최대 집하전문점</span>
+          </div>
+          <p class="text-sm text-slate-400 font-medium">
+            "브랜드의 가치는 사람입니다" | "순간의 선택이 고객사의 10년을 좌우합니다"
+          </p>
+        </div>
+
+        <!-- 빠른 메뉴 링크 -->
+        <div class="flex flex-wrap gap-5 text-sm font-bold text-slate-300">
+          <a href="#about" class="hover:text-brand-orange transition-colors">회사소개</a>
+          <a href="#services" class="hover:text-brand-orange transition-colors">핵심서비스</a>
+          <a href="#system" class="hover:text-brand-orange transition-colors">365 특화시스템</a>
+          <a href="#consult" class="hover:text-brand-orange transition-colors">견적·계약상담</a>
+          <a href="#location" class="hover:text-brand-orange transition-colors">오시는 길</a>
+        </div>
+      </div>
+
+      <!-- 사업자 및 연락처 상세 정보 -->
+      <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+        <div class="space-y-1.5">
+          <p>
+            <strong class="text-white">상호:</strong> 택배365.com (택배 365 기업고객집하) &nbsp;|&nbsp;
+            <strong class="text-white">대표:</strong> 남영준 (Nam Young Joon) &nbsp;|&nbsp;
+            <strong class="text-white">협력사:</strong> 한진택배 · CJ대한통운 협력 운영
+          </p>
+          <p>
+            <strong class="text-white">주소:</strong> 경상북도 구미시 상모로9길 28, 1층 &nbsp;|&nbsp;
+            <strong class="text-white">운영시간:</strong> AM 10:00 ~ PM 6:00 (개인집하 접수)
+          </p>
+          <p>
+            <strong class="text-white">C.S / 접수:</strong> <a href="tel:054-465-3650" class="text-slate-200 hover:text-brand-orange">054-465-3650</a> &nbsp;|&nbsp;
+            <strong class="text-white">직통 문의:</strong> <a href="tel:010-8577-3330" class="text-brand-orange font-bold">010-8577-3330</a>
+          </p>
+        </div>
+        <div class="text-slate-500 text-xs">
+          &copy; 2026 택배365.com. All Rights Reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 9. 우측 하단 플로팅 퀵 상담 바 (Floating Quick Bar)                      -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col items-end gap-2.5">
+    <!-- 빠른 견적 스크롤 버튼 -->
+    <a href="#consult" class="flex items-center gap-2 px-4 py-3 rounded-full bg-brand-navy hover:bg-brand-navyLight text-white font-extrabold text-xs sm:text-sm shadow-xl border border-white/15 transition-all">
+      <svg class="w-4 h-4 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125" />
+      </svg>
+      <span>빠른 견적 문의</span>
+    </a>
+
+    <!-- 원터치 전화 연결 버튼 -->
+    <a href="tel:010-8577-3330" class="relative pulse-ring flex items-center gap-2 px-4 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-black text-xs sm:text-sm shadow-orange transition-all">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+      <span>010-8577-3330</span>
+    </a>
+
+    <!-- 최상단 이동 버튼 -->
+    <button id="scroll-top-btn" type="button" aria-label="맨 위로 이동"
+      class="w-11 h-11 rounded-full bg-white hover:bg-slate-100 text-brand-navy border border-slate-200 shadow-lg flex items-center justify-center transition-all">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 10. 커스텀 알림 & 상담 접수 완료 모달 (alert() 대체 UI)                 -->
+  <!-- ===================================================================== -->
+  <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border border-slate-100 transform transition-all">
+      <div class="w-14 h-14 rounded-2xl bg-brand-orange/15 text-brand-orange flex items-center justify-center mx-auto mb-4">
+        <svg id="modal-icon-success" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <svg id="modal-icon-warn" class="w-8 h-8 hidden text-brand-red" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+        </svg>
+      </div>
+      <h3 id="modal-title" class="text-xl font-black text-brand-navy text-center mb-2">상담 신청이 접수되었습니다</h3>
+      <div id="modal-body" class="text-sm text-slate-600 text-center leading-relaxed mb-6 space-y-2"></div>
+      <div class="flex flex-col gap-2">
+        <button id="modal-close-btn" type="button" class="w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-navyLight text-white font-extrabold text-sm transition-colors">
+          확인
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 메시지 배너 -->
+  <div id="toast-msg" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-full bg-brand-navy text-white text-sm font-bold shadow-xl border border-white/15">
+    클립보드에 복사되었습니다.
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 인터랙션 스크립트                                                      -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. 모바일 메뉴 토글
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // 2. 최상단 이동 버튼
+      const scrollTopBtn = document.getElementById('scroll-top-btn');
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // 3. 커스텀 모달 제어 함수
+      const modal = document.getElementById('custom-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const modalBody = document.getElementById('modal-body');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+      const iconSuccess = document.getElementById('modal-icon-success');
+      const iconWarn = document.getElementById('modal-icon-warn');
+
+      function showModal(title, htmlContent, isWarning = false) {
+        modalTitle.textContent = title;
+        modalBody.innerHTML = htmlContent;
+        if (isWarning) {
+          iconSuccess.classList.add('hidden');
+          iconWarn.classList.remove('hidden');
+        } else {
+          iconWarn.classList.add('hidden');
+          iconSuccess.classList.remove('hidden');
+        }
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      // 4. 클립보드 복사 유틸리티 (execCommand 기반)
+      const toastMsg = document.getElementById('toast-msg');
+      function copyTextToClipboard(text, label) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          toastMsg.textContent = `${label} (${text})가 복사되었습니다.`;
+          toastMsg.classList.remove('hidden');
+          setTimeout(() => toastMsg.classList.add('hidden'), 2600);
+        } catch (err) {
+          showModal('안내', `아래 정보를 직접 복사해 주세요:<br/><strong>${text}</strong>`);
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      document.getElementById('copy-phone-btn').addEventListener('click', () => {
+        copyTextToClipboard('010-8577-3330', '직통 상담 번호');
+      });
+
+      document.getElementById('copy-address-btn').addEventListener('click', () => {
+        copyTextToClipboard('경상북도 구미시 상모로9길 28, 1층', '택배365.com 주소');
+      });
+
+      // 5. 상담 신청 폼 검증 및 접수 피드백
+      // ▼ Apps Script 배포 후 받은 웹 앱 URL을 따옴표 안에 붙여넣으세요
+      const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxueZ0CLJoNQish0ifoXkigRJsAusWzfvQ2bYAc70trBIupatpKSNvIxE8qh75JkV-6/exec';
+      const consultForm = document.getElementById('consult-form');
+      consultForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const companyName = document.getElementById('companyName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const monthlyVolume = document.querySelector('input[name="monthlyVolume"]:checked')?.value || '';
+        const itemSize = document.querySelector('input[name="itemSize"]:checked')?.value || '';
+        const serviceType = document.getElementById('serviceType').value;
+        const memo = document.getElementById('memo').value.trim();
+        const submitBtn = consultForm.querySelector('button[type="submit"]');
+        if (submitBtn.disabled) return;
+
+        if (!companyName || !phone) {
+          showModal(
+            '필수 입력 항목 확인',
+            '원활한 맞춤 운임 안내를 위해 <strong>업체명(성함)</strong>과 <strong>담당자 연락처</strong>를 입력해 주세요.',
+            true
+          );
+          return;
+        }
+
+        if (!document.getElementById('agree').checked) {
+          showModal('동의 확인', '<strong>개인정보 수집·이용</strong>에 동의해 주세요.', true);
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-60');
+        try {
+          const res = await fetch(SHEET_URL, {
+            method: 'POST',
+            body: new URLSearchParams({
+              companyName, phone, monthlyVolume, itemSize, serviceType, memo,
+              agree: 'Y', website: document.getElementById('website').value
+            })
+          });
+          const result = await res.json();
+          if (!result.ok) throw new Error(result.error);
+        } catch (err) {
+          showModal('접수 실패', '접수가 전송되지 않았습니다.<br/><strong class="text-brand-orange">010-8577-3330</strong>으로 전화 또는 문자 부탁드립니다.', true);
+          return;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-60');
+        }
+
+        const esc = (v) => v.replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
+        const summaryHtml = `
+          <p><strong class="text-brand-navy">${esc(companyName)}</strong> 고객님의 맞춤 물류 상담이 정상 접수되었습니다.</p>
+          <div class="bg-slate-50 rounded-2xl p-4 text-left text-xs space-y-1.5 border border-slate-200 mt-3">
+            <p><strong>연락처:</strong> ${esc(phone)}</p>
+            <p><strong>희망 서비스:</strong> ${serviceType}</p>
+            <p><strong>월 예상 물량:</strong> ${monthlyVolume} / <strong>규격:</strong> ${itemSize}</p>
+          </div>
+          <p class="text-xs text-slate-500 pt-2">
+            전담 영업팀에서 확인 후 빠르게 연락드리겠습니다.<br/>
+            급하신 경우 <strong class="text-brand-orange">010-8577-3330</strong>으로 바로 전화 주세요.
+          </p>
+        `;
+
+        showModal('맞춤 상담 접수 완료', summaryHtml, false);
+        consultForm.reset();
+      });
+    });
+  </script>
+</body>
+</html>
