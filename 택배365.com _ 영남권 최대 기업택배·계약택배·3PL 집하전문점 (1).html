@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>택배365.com | 영남권 최대 기업택배·계약택배·3PL 집하전문점</title>
+  <meta name="description" content="택배365.com - 경북 구미·김천·성주·상주 영남권 최대 기업택배·계약택배·3PL 물류대행 집하전문점. 한진택배·CJ대한통운 협력 운영, 네이버 N도착보장 집하 전문, 실시간 운송장 조회 및 무료 맞춤 단가 상담." />
+  <meta name="keywords" content="택배365, 구미택배, 김천택배, 성주택배, 상주택배, 기업택배, 계약택배, 3PL, 물류대행, 네이버 N도착보장, 한진택배 집하, CJ대한통운 집하, 영남권 택배" />
+  <meta property="og:title" content="택배365.com | 영남권 최대 기업택배·계약택배·3PL 집하전문점" />
+  <meta property="og:description" content="구미·김천·성주·상주 당일 집하! 한진택배·CJ대한통운 협력 운영, 네이버 N도착보장, 3PL 물류대행 무료 상담 신청." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f4f6f9;
+      --surface: #ffffff;
+      --text-main: #111827;
+      --text-sub: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --accent-green: #03d14d;
+      --accent-green-dark: #00a93d;
+      --accent-navy: #0f172a;
+      --radius-xl: 22px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.28);
+      --cta-bar-h: 78px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+      padding-bottom: calc(var(--cta-bar-h) + var(--safe-bottom));
+      line-height: 1.5;
+    }
+
+    /* ===== HERO 3D STAGE ===== */
+    .hero-wrapper {
+      position: relative;
+      width: 100%;
+      min-height: 600px;
+      height: min(88vh, 760px);
+      overflow: hidden;
+      color: #fff;
+      background: #042b16;
+      transition: background 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+
+    /* Dynamic gradient backdrop layers */
+    .hero-bg-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      transition: opacity 0.75s ease;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hero-bg-layer.active {
+      opacity: 1;
+    }
+
+    #heroCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Top Minimal Header */
+    .hero-topbar {
+      position: relative;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 0;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.05rem;
+      letter-spacing: -0.03em;
+      background: rgba(10, 15, 28, 0.34);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 7px 14px 7px 9px;
+      border-radius: 999px;
+    }
+    .brand-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--accent-green);
+      color: #052e16;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 0.78rem;
+      box-shadow: 0 2px 10px rgba(3, 209, 77, 0.45);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .topbar-nav-links {
+      display: none;
+      align-items: center;
+      gap: 18px;
+      margin-right: 10px;
+    }
+    .topbar-nav-links a {
+      color: rgba(255, 255, 255, 0.88);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .topbar-nav-links a:hover {
+      color: #fff;
+    }
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(10, 15, 28, 0.28);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .icon-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-1px);
+    }
+    .legacy-site-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(10, 15, 28, 0.34);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .legacy-site-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-1px);
+    }
+
+    /* 3D Perspective Stage */
+    .stage-3d {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      perspective: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      padding-bottom: 175px;
+    }
+
+    .stage-rig {
+      position: relative;
+      width: min(92vw, 520px);
+      height: min(44vh, 340px);
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out;
+    }
+
+    .scene-3d {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      opacity: 0;
+      transform: translate3d(0, 26px, -120px) scale(0.92);
+      transition: opacity 0.65s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .scene-3d.active {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    /* Scene 1: Deep Green Portal + Floating 3D Parcel Cube */
+    .s1-portal {
+      position: absolute;
+      border-radius: 44px;
+      border: 18px solid rgba(0, 230, 90, 0.18);
+      box-shadow: 0 0 60px rgba(0, 230, 90, 0.25), inset 0 0 50px rgba(0, 230, 90, 0.22);
+      transform-style: preserve-3d;
+      animation: portalFloat 6s ease-in-out infinite;
+    }
+    .s1-portal.p1 { width: 290px; height: 290px; transform: rotateY(-20deg) rotateX(8deg) translateZ(-90px); }
+    .s1-portal.p2 { width: 215px; height: 215px; border-width: 14px; border-color: rgba(16, 255, 118, 0.48); background: rgba(16, 185, 129, 0.18); transform: rotateY(-20deg) rotateX(8deg) translateZ(-30px); animation-delay: -1s; }
+    .s1-portal.p3 { width: 140px; height: 140px; border-width: 0; background: linear-gradient(135deg, #22c55e, #059669); box-shadow: 0 0 80px rgba(34, 197, 94, 0.75); transform: rotateY(-20deg) rotateX(8deg) translateZ(15px); animation-delay: -2s; }
+
+    .cube-wrap {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      transform-style: preserve-3d;
+      transform: rotateX(-22deg) rotateY(32deg) translateZ(95px);
+      animation: cubeOrbit 7s ease-in-out infinite;
+    }
+    .cube-face {
+      position: absolute;
+      width: 112px;
+      height: 112px;
+      border-radius: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.5);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: #fff;
+      backface-visibility: visible;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .cube-face.front  { background: linear-gradient(135deg, #22e58b, #00a93d); transform: translateZ(56px); }
+    .cube-face.back   { background: linear-gradient(135deg, #065f46, #064e3b); transform: rotateY(180deg) translateZ(56px); }
+    .cube-face.right  { background: linear-gradient(135deg, #8b5cf6, #4f46e5); transform: rotateY(90deg) translateZ(56px); }
+    .cube-face.left   { background: linear-gradient(135deg, #fbbf24, #ea580c); transform: rotateY(-90deg) translateZ(56px); }
+    .cube-face.top    { background: linear-gradient(135deg, #a7f3d0, #34d399); color: #064e3b; transform: rotateX(90deg) translateZ(56px); }
+    .cube-face.bottom { background: #022c22; transform: rotateX(-90deg) translateZ(56px); }
+
+    .floating-chip {
+      position: absolute;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      white-space: nowrap;
+      animation: chipBob 4.2s ease-in-out infinite;
+    }
+
+    /* Scene 2: Royal Blue Dual Carrier Tilted Planes */
+    .s2-plane {
+      position: absolute;
+      width: 195px;
+      height: 220px;
+      border-radius: 26px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1.5px solid rgba(255, 255, 255, 0.32);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .s2-plane.hanjin {
+      background: linear-gradient(155deg, rgba(14, 116, 224, 0.92), rgba(11, 35, 92, 0.94));
+      transform: translate3d(-104px, -10px, 42px) rotateY(22deg) rotateX(6deg) rotateZ(-4deg);
+      animation: planeLeft 5.8s ease-in-out infinite;
+    }
+    .s2-plane.cj {
+      background: linear-gradient(155deg, rgba(239, 68, 68, 0.88), rgba(29, 78, 216, 0.92));
+      transform: translate3d(104px, 18px, 16px) rotateY(-20deg) rotateX(5deg) rotateZ(4deg);
+      animation: planeRight 6.2s ease-in-out infinite;
+    }
+    .s2-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      width: fit-content;
+    }
+    .s2-big {
+      font-size: 1.6rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+    }
+    .s2-sub {
+      font-size: 0.78rem;
+      opacity: 0.88;
+    }
+
+    /* Scene 3: Screenshot 22496 inspired Stacked Perspective Cards (Violet/Green) */
+    .s3-panel {
+      position: absolute;
+      border-radius: 26px;
+      box-shadow: 0 28px 65px rgba(15, 3, 35, 0.55);
+      transform-origin: center center;
+    }
+    .s3-panel.back {
+      width: 225px;
+      height: 290px;
+      background: linear-gradient(145deg, #c084fc, #4c1d95 45%, #064e3b);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      transform: translate3d(28px, -6px, -20px) rotateY(-38deg) rotateX(8deg);
+      animation: panelFan1 6.5s ease-in-out infinite;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+    .s3-panel.mid {
+      width: 195px;
+      height: 255px;
+      background: linear-gradient(160deg, rgba(196, 181, 253, 0.94), rgba(139, 92, 246, 0.78));
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      transform: translate3d(-46px, 8px, 35px) rotateY(-32deg) rotateX(6deg);
+      animation: panelFan2 6.5s ease-in-out infinite;
+    }
+    .s3-panel.front {
+      width: 148px;
+      height: 175px;
+      background: linear-gradient(145deg, #03d14d, #047857);
+      border: 2px solid rgba(255, 255, 255, 0.55);
+      transform: translate3d(-96px, 24px, 85px) rotateY(-26deg) rotateX(8deg);
+      animation: panelFan3 6.5s ease-in-out infinite;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 12px;
+      font-weight: 900;
+    }
+
+    /* Scene 4: 3PL Dark Slate & Cyan Isometric Rack */
+    .s4-stack {
+      position: relative;
+      width: 240px;
+      height: 200px;
+      transform-style: preserve-3d;
+      transform: rotateX(52deg) rotateZ(-36deg);
+      animation: rackHover 6.8s ease-in-out infinite;
+    }
+    .s4-layer {
+      position: absolute;
+      inset: 0;
+      border-radius: 24px;
+      border: 2px solid rgba(34, 211, 238, 0.55);
+      background: linear-gradient(135deg, rgba(8, 145, 178, 0.25), rgba(15, 23, 42, 0.75));
+      box-shadow: 0 0 36px rgba(6, 182, 212, 0.35);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 16px;
+    }
+    .s4-layer.l1 { transform: translateZ(-52px); opacity: 0.55; }
+    .s4-layer.l2 { transform: translateZ(0px); opacity: 0.8; }
+    .s4-layer.l3 { transform: translateZ(52px); background: linear-gradient(135deg, rgba(6, 182, 212, 0.42), rgba(15, 23, 42, 0.82)); }
+    .s4-cell {
+      border-radius: 8px;
+      background: rgba(34, 211, 238, 0.28);
+      border: 1px solid rgba(165, 243, 252, 0.45);
+    }
+    .s4-badge {
+      position: absolute;
+      transform: translate3d(0, -10px, 120px);
+      background: rgba(6, 182, 212, 0.24);
+      border: 1.5px solid #22d3ee;
+      backdrop-filter: blur(10px);
+      padding: 10px 18px;
+      border-radius: 16px;
+      font-weight: 900;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      color: #ecfeff;
+      box-shadow: 0 12px 35px rgba(6, 182, 212, 0.45);
+      animation: chipBob 4.6s ease-in-out infinite;
+    }
+
+    /* Scene 5: Regional Hub Amber/Orange Beacon Rings */
+    .s5-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid rgba(251, 146, 60, 0.55);
+      animation: beaconPulse 4.2s ease-out infinite;
+    }
+    .s5-ring.r1 { width: 170px; height: 170px; animation-delay: 0s; }
+    .s5-ring.r2 { width: 250px; height: 250px; animation-delay: 1.1s; }
+    .s5-ring.r3 { width: 330px; height: 330px; animation-delay: 2.2s; }
+    .s5-hub-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      transform: rotateX(12deg) rotateY(-12deg) translateZ(50px);
+      animation: hubFloat 5.6s ease-in-out infinite;
+    }
+    .s5-hub {
+      padding: 14px 20px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(249, 115, 22, 0.92), rgba(194, 65, 12, 0.92));
+      border: 1.5px solid rgba(255, 237, 213, 0.55);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+      font-weight: 900;
+      font-size: 1.05rem;
+      text-align: center;
+    }
+    .s5-hub small {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
+
+    @keyframes portalFloat {
+      0%, 100% { transform: rotateY(-20deg) rotateX(8deg) translateY(0px) translateZ(-40px); }
+      50% { transform: rotateY(-12deg) rotateX(12deg) translateY(-10px) translateZ(-10px); }
+    }
+    @keyframes cubeOrbit {
+      0%, 100% { transform: rotateX(-22deg) rotateY(28deg) translateY(0px) translateZ(95px); }
+      50% { transform: rotateX(-12deg) rotateY(62deg) translateY(-14px) translateZ(110px); }
+    }
+    @keyframes chipBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes planeLeft {
+      0%, 100% { transform: translate3d(-104px, -10px, 42px) rotateY(22deg) rotateX(6deg) rotateZ(-4deg); }
+      50% { transform: translate3d(-94px, -22px, 56px) rotateY(15deg) rotateX(10deg) rotateZ(-2deg); }
+    }
+    @keyframes planeRight {
+      0%, 100% { transform: translate3d(104px, 16px, 16px) rotateY(-20deg) rotateX(5deg) rotateZ(4deg); }
+      50% { transform: translate3d(94px, 4px, 32px) rotateY(-13deg) rotateX(9deg) rotateZ(2deg); }
+    }
+    @keyframes panelFan1 {
+      0%, 100% { transform: translate3d(28px, -6px, -20px) rotateY(-38deg) rotateX(8deg); }
+      50% { transform: translate3d(38px, -14px, -10px) rotateY(-32deg) rotateX(11deg); }
+    }
+    @keyframes panelFan2 {
+      0%, 100% { transform: translate3d(-46px, 8px, 35px) rotateY(-32deg) rotateX(6deg); }
+      50% { transform: translate3d(-52px, -4px, 48px) rotateY(-26deg) rotateX(9deg); }
+    }
+    @keyframes panelFan3 {
+      0%, 100% { transform: translate3d(-96px, 24px, 85px) rotateY(-26deg) rotateX(8deg); }
+      50% { transform: translate3d(-102px, 12px, 102px) rotateY(-18deg) rotateX(12deg); }
+    }
+    @keyframes rackHover {
+      0%, 100% { transform: rotateX(52deg) rotateZ(-36deg) translateY(0px); }
+      50% { transform: rotateX(48deg) rotateZ(-30deg) translateY(-12px); }
+    }
+    @keyframes beaconPulse {
+      0% { transform: scale(0.75); opacity: 0.78; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+    @keyframes hubFloat {
+      0%, 100% { transform: rotateX(12deg) rotateY(-12deg) translateY(0px) translateZ(50px); }
+      50% { transform: rotateX(8deg) rotateY(-4deg) translateY(-10px) translateZ(65px); }
+    }
+
+    /* ===== OVERLAY PEEK CAROUSEL ===== */
+    .carousel-shell {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 24px;
+      z-index: 15;
+    }
+
+    .carousel-viewport {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      padding: 6px 0 8px;
+      cursor: grab;
+      touch-action: pan-y;
+    }
+    .carousel-viewport:active {
+      cursor: grabbing;
+    }
+
+    .carousel-track {
+      display: flex;
+      gap: 14px;
+      will-change: transform;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      padding-left: calc(50% - var(--card-w, 300px) / 2);
+      padding-right: calc(50% - var(--card-w, 300px) / 2);
+    }
+
+    .promo-card {
+      flex: 0 0 var(--card-w, 300px);
+      height: 162px;
+      border-radius: 20px;
+      padding: 20px 22px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.45s ease, opacity 0.45s ease, filter 0.45s ease;
+      cursor: pointer;
+    }
+    .promo-card:not(.active) {
+      opacity: 0.72;
+      transform: scale(0.94);
+      filter: saturate(0.85);
+    }
+    .promo-card.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      width: fit-content;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.01em;
+    }
+    .card-copy {
+      position: relative;
+      z-index: 2;
+      max-width: 75%;
+    }
+    .card-title {
+      margin: 6px 0 4px;
+      font-size: 1.24rem;
+      line-height: 1.22;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+    .card-sub {
+      margin: 0;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.35;
+    }
+    .card-deco {
+      position: absolute;
+      right: -8px;
+      bottom: -8px;
+      width: 122px;
+      height: 122px;
+      opacity: 0.92;
+      pointer-events: none;
+      display: grid;
+      place-items: center;
+      transform: rotate(-8deg);
+    }
+
+    /* Indicator pill inside right-bottom of active carousel frame */
+    .carousel-control-anchor {
+      position: absolute;
+      bottom: 18px;
+      left: 50%;
+      width: var(--card-w, 300px);
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 14px;
+      pointer-events: none;
+      z-index: 25;
+    }
+    .carousel-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(8, 12, 22, 0.76);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 4px 10px 4px 6px;
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .play-toggle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 0.65rem;
+      padding: 0;
+    }
+    .play-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .carousel-arrow {
+      display: none;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 26;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(10, 15, 28, 0.45);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      cursor: pointer;
+      place-items: center;
+      font-size: 1.1rem;
+    }
+    .carousel-arrow.prev { left: 10px; }
+    .carousel-arrow.next { right: 10px; }
+
+    /* ===== MAIN CONTENT SECTIONS ===== */
+    .content-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border-radius: var(--radius-xl);
+      padding: 26px 22px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+      border: 1px solid rgba(15, 23, 42, 0.05);
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--accent-green-dark);
+      background: #e8fbf0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .section-title {
+      margin: 0 0 8px;
+      font-size: 1.38rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+    }
+    .section-desc {
+      margin: 0 0 20px;
+      font-size: 0.92rem;
+      color: var(--text-sub);
+    }
+
+    /* Live Tracking Widget */
+    .tracking-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .carrier-tab {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border);
+      background: #f9fafb;
+      color: var(--text-sub);
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .carrier-tab.active[data-carrier="hanjin"] {
+      background: #eef5ff;
+      border-color: #1d4ed8;
+      color: #1d4ed8;
+    }
+    .carrier-tab.active[data-carrier="cj"] {
+      background: #fff1f2;
+      border-color: #e11d48;
+      color: #be123c;
+    }
+
+    .tracking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tracking-input {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border);
+      font-size: 1rem;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .tracking-input:focus {
+      border-color: var(--accent-green-dark);
+      box-shadow: 0 0 0 3px rgba(3, 209, 77, 0.16);
+    }
+    .tracking-submit {
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      border: none;
+      background: var(--accent-navy);
+      color: #fff;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+    .tracking-submit:hover {
+      background: #1e293b;
+      transform: translateY(-1px);
+    }
+    .tracking-hint {
+      margin: 10px 0 0;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Carrier Cooperation Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .partner-card {
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .partner-card.hanjin { border-top: 4px solid #1d4ed8; }
+    .partner-card.cj { border-top: 4px solid #dc2626; }
+    .partner-card h3 {
+      margin: 0;
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+    .partner-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-sub);
+    }
+    .partner-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      font-size: 0.85rem;
+      color: var(--text-sub);
+    }
+    .partner-list li {
+      margin-bottom: 4px;
+    }
+
+    /* Service highlights */
+    .feature-box {
+      padding: 18px 16px;
+      border-radius: var(--radius-lg);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+    }
+    .feature-box .f-num {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--accent-green-dark);
+    }
+    .feature-box h4 {
+      margin: 4px 0 5px;
+      font-size: 0.98rem;
+      font-weight: 800;
+    }
+    .feature-box p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text-sub);
+    }
+
+    /* Regional Pickup Tabs */
+    .region-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+    }
+    .region-btn {
+      flex: 0 0 auto;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .region-btn.active {
+      background: var(--accent-navy);
+      border-color: var(--accent-navy);
+      color: #fff;
+    }
+    .region-panel {
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .region-panel h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      font-weight: 900;
+    }
+    .region-panel p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .region-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 4px;
+    }
+    .region-tags span {
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(3, 209, 77, 0.2);
+      border: 1px solid rgba(3, 209, 77, 0.45);
+      color: #a7f3d0;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Footer */
+    .site-footer {
+      max-width: 1120px;
+      margin: 0 auto 24px;
+      padding: 20px;
+      color: var(--text-sub);
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .footer-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 0.84rem;
+    }
+    .footer-chip:hover {
+      border-color: var(--accent-green-dark);
+    }
+
+    /* ===== FIXED BOTTOM FULL-WIDTH CTA BAR (Naver Membership Inspired) ===== */
+    .fixed-cta-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      padding: 12px 16px calc(12px + var(--safe-bottom));
+      display: flex;
+      justify-content: center;
+    }
+    .fixed-cta-btn {
+      width: 100%;
+      max-width: 720px;
+      height: 52px;
+      border: none;
+      border-radius: 13px;
+      background: var(--accent-green);
+      color: #052e16;
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(3, 209, 77, 0.35);
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+    .fixed-cta-btn:hover {
+      background: #02c046;
+      transform: translateY(-1px);
+    }
+    .fixed-cta-btn:active {
+      transform: scale(0.99);
+    }
+    .cta-pill-tag {
+      background: #052e16;
+      color: var(--accent-green);
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    /* ===== CONSULTATION MODAL ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-sheet {
+      width: 100%;
+      max-width: 500px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #fff;
+      border-radius: 24px 24px 0 0;
+      padding: 24px 22px 28px;
+      box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.28);
+      animation: sheetUp 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes sheetUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    .modal-header h2 {
+      margin: 0;
+      font-size: 1.24rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+    }
+    .modal-header p {
+      margin: 4px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-sub);
+    }
+    .modal-close {
+      border: none;
+      background: #f3f4f6;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.15rem;
+      cursor: pointer;
+      color: #374151;
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-size: 0.94rem;
+      font-family: inherit;
+      outline: none;
+    }
+    .form-control:focus {
+      border-color: var(--accent-green-dark);
+      box-shadow: 0 0 0 3px rgba(3, 209, 77, 0.16);
+    }
+    .radio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .radio-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 10px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      background: #f9fafb;
+      transition: all 0.15s;
+    }
+    .radio-card input {
+      display: none;
+    }
+    .radio-card.selected {
+      background: #e8fbf0;
+      border-color: var(--accent-green-dark);
+      color: #065f46;
+    }
+    .submit-consult-btn {
+      width: 100%;
+      height: 50px;
+      border: none;
+      border-radius: 12px;
+      background: var(--accent-green);
+      color: #052e16;
+      font-size: 0.98rem;
+      font-weight: 900;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .submit-consult-btn:hover {
+      background: #02c046;
+    }
+
+    .success-view {
+      text-align: center;
+      padding: 14px 4px 8px;
+    }
+    .success-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #e8fbf0;
+      color: var(--accent-green-dark);
+      font-size: 1.9rem;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 14px;
+      font-weight: 900;
+    }
+    .summary-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: left;
+      font-size: 0.85rem;
+      margin: 16px 0;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      border-bottom: 1px dashed #e5e7eb;
+    }
+    .summary-row:last-child {
+      border-bottom: none;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      z-index: 80;
+      background: rgba(15, 23, 42, 0.92);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      transition: transform 0.28s ease;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 768px) {
+      :root {
+        --card-w: 440px;
+      }
+      .topbar-nav-links {
+        display: flex;
+      }
+      .hero-wrapper {
+        height: min(82vh, 720px);
+      }
+      .promo-card {
+        height: 174px;
+        padding: 24px 28px;
+      }
+      .card-title {
+        font-size: 1.48rem;
+      }
+      .card-sub {
+        font-size: 0.9rem;
+      }
+      .carousel-arrow {
+        display: grid;
+      }
+      .tracking-form {
+        flex-direction: row;
+      }
+      .tracking-submit {
+        min-width: 150px;
+      }
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .modal-backdrop {
+        align-items: center;
+        padding: 20px;
+      }
+      .modal-sheet {
+        border-radius: 24px;
+      }
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    @media (max-width: 420px) {
+      :root {
+        --card-w: 286px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== 3D MOTION HERO & OVERLAY CAROUSEL ===== -->
+  <header class="hero-wrapper" id="hero">
+    <!-- Dynamic theme backdrops -->
+    <div class="hero-bg-layer active" data-bg="0" style="background: radial-gradient(circle at 52% 36%, #00d957 0%, #065f30 42%, #022010 100%);"></div>
+    <div class="hero-bg-layer" data-bg="1" style="background: radial-gradient(circle at 58% 30%, #2563eb 0%, #0f296b 46%, #07102a 100%);"></div>
+    <div class="hero-bg-layer" data-bg="2" style="background: linear-gradient(125deg, #f3ecff 0%, #7e22ce 42%, #1d0636 78%, #042f1a 100%);"></div>
+    <div class="hero-bg-layer" data-bg="3" style="background: radial-gradient(circle at 46% 34%, #0891b2 0%, #0c3654 46%, #061321 100%);"></div>
+    <div class="hero-bg-layer" data-bg="4" style="background: radial-gradient(circle at 54% 38%, #f97316 0%, #9a3412 40%, #0f172a 92%);"></div>
+
+    <!-- Canvas particle / kinetic ray engine -->
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Minimal top navigation -->
+    <div class="hero-topbar">
+      <a href="#hero" class="brand-logo" aria-label="택배365.com 홈">
+        <span class="brand-mark">365</span>
+        <span>택배365.com</span>
+      </a>
+      <div class="topbar-actions">
+        <nav class="topbar-nav-links" aria-label="주요 메뉴">
+          <a href="#tracking">운송장 조회</a>
+          <a href="#carriers">협력 택배사</a>
+          <a href="#regions">집하 지역</a>
+        </nav>
+        <a href="https://www.xn--365-h50n604f.com/" target="_blank" rel="noopener noreferrer" class="legacy-site-btn" title="기존 공식 홈페이지로 이동">기존 홈페이지 보기 ↗</a>
+        <a id="topCallLink" href="tel:054-465-3650" class="icon-btn" title="전화 상담" aria-label="전화 상담">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <button id="shareBtn" class="icon-btn" type="button" title="페이지 링크 복사" aria-label="페이지 링크 복사">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 3D Perspective Objects Stage -->
+    <div class="stage-3d" aria-hidden="true">
+      <div class="stage-rig" id="stageRig">
+        <!-- Scene 1: Emerald Portal + 3D Cube -->
+        <div class="scene-3d active" data-scene="0">
+          <div class="s1-portal p1"></div>
+          <div class="s1-portal p2"></div>
+          <div class="s1-portal p3"></div>
+          <div class="cube-wrap">
+            <div class="cube-face front">365</div>
+            <div class="cube-face back">BOX</div>
+            <div class="cube-face right">계약</div>
+            <div class="cube-face left">단가</div>
+            <div class="cube-face top">기업</div>
+            <div class="cube-face bottom"></div>
+          </div>
+          <div class="floating-chip" style="top:14%; left:6%; animation-delay:-0.8s;">맞춤 계약 단가</div>
+          <div class="floating-chip" style="bottom:18%; right:4%; animation-delay:-2.1s;">영남권 최대 집하점</div>
+        </div>
+
+        <!-- Scene 2: Royal Blue Hanjin + CJ Dual Planes -->
+        <div class="scene-3d" data-scene="1">
+          <div class="s2-plane hanjin">
+            <span class="s2-tag">PARTNER 01</span>
+            <div>
+              <div class="s2-big">한진택배</div>
+              <div class="s2-sub">기업·계약택배 안정 집하</div>
+            </div>
+          </div>
+          <div class="s2-plane cj">
+            <span class="s2-tag">PARTNER 02</span>
+            <div>
+              <div class="s2-big">CJ대한통운</div>
+              <div class="s2-sub">전국 빠른 간선 연계</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 3: Screenshot 22496 inspired Stacked Perspective Cards -->
+        <div class="scene-3d" data-scene="2">
+          <div class="s3-panel back">
+            <div style="font-size:0.74rem; font-weight:800; opacity:0.85;">도착보장 집하 특화</div>
+            <div style="font-size:1.35rem; font-weight:900; line-height:1.15;">네이버<br>N도착보장</div>
+          </div>
+          <div class="s3-panel mid"></div>
+          <div class="s3-panel front">
+            <div>
+              <div style="font-size:2.1rem; line-height:1;">N</div>
+              <div style="font-size:0.82rem; margin-top:6px;">정시 출고<br>전담 시스템</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 4: 3PL Isometric Warehouse Rack -->
+        <div class="scene-3d" data-scene="3">
+          <div class="s4-stack">
+            <div class="s4-layer l1">
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+            </div>
+            <div class="s4-layer l2">
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+            </div>
+            <div class="s4-layer l3">
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+              <div class="s4-cell"></div><div class="s4-cell"></div><div class="s4-cell"></div>
+            </div>
+          </div>
+          <div class="s4-badge">3PL 원스톱 출고</div>
+        </div>
+
+        <!-- Scene 5: Regional Hub Amber Beacon -->
+        <div class="scene-3d" data-scene="4">
+          <div class="s5-ring r1"></div>
+          <div class="s5-ring r2"></div>
+          <div class="s5-ring r3"></div>
+          <div class="s5-hub-grid">
+            <div class="s5-hub">구미<small>본점·공단 집하</small></div>
+            <div class="s5-hub">김천<small>당일 방문 수거</small></div>
+            <div class="s5-hub">성주<small>농산물·기업 물류</small></div>
+            <div class="s5-hub">상주<small>대량 계약 출고</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay Peek Carousel -->
+    <div class="carousel-shell" id="carouselShell">
+      <button type="button" class="carousel-arrow prev" id="prevSlideBtn" aria-label="이전 슬라이드">‹</button>
+      <button type="button" class="carousel-arrow next" id="nextSlideBtn" aria-label="다음 슬라이드">›</button>
+
+      <div class="carousel-viewport" id="carouselViewport">
+        <div class="carousel-track" id="carouselTrack"></div>
+      </div>
+
+      <div class="carousel-control-anchor">
+        <div class="carousel-pill">
+          <button type="button" class="play-toggle" id="playToggleBtn" aria-label="자동 재생 일시정지">❚❚</button>
+          <span id="slideCounter">1/5</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN SCROLLABLE SECTIONS ===== -->
+  <main class="content-container">
+
+    <!-- 1. 실시간 운송장 빠른 조회창 -->
+    <section class="section-card" id="tracking">
+      <span class="section-eyebrow">실시간 공식 연결</span>
+      <h2 class="section-title">운송장 빠른 조회</h2>
+      <p class="section-desc">택배사를 선택하고 운송장 번호를 입력하면 한진택배·CJ대한통운 공식 조회 페이지가 새 탭으로 바로 열립니다.</p>
+
+      <div class="tracking-tabs" role="tablist" aria-label="택배사 선택">
+        <button type="button" class="carrier-tab active" data-carrier="hanjin" role="tab" aria-selected="true">한진택배 조회</button>
+        <button type="button" class="carrier-tab" data-carrier="cj" role="tab" aria-selected="false">CJ대한통운 조회</button>
+      </div>
+
+      <form class="tracking-form" id="trackingForm">
+        <input
+          type="text"
+          inputmode="numeric"
+          id="trackingInput"
+          class="tracking-input"
+          placeholder="운송장 번호 숫자만 입력 (예: 463777550552)"
+          aria-label="운송장 번호 입력"
+        />
+        <button type="submit" class="tracking-submit">배송조회 새 탭 열기</button>
+      </form>
+      <p class="tracking-hint" id="trackingHint">선택된 조회 경로: 한진택배 공식 배송조회 (wblnumText2=)</p>
+    </section>
+
+    <!-- 2. 한진·CJ 협력 운영 소개 -->
+    <section class="section-card" id="carriers">
+      <span class="section-eyebrow">Dual Carrier Network</span>
+      <h2 class="section-title">한진택배 · CJ대한통운 협력 운영</h2>
+      <p class="section-desc">물량 규모와 상품 특성에 맞춰 최적의 택배사를 매칭하고, 영남권 최대 집하 인프라로 안정적인 출고를 지원합니다.</p>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <article class="partner-card hanjin">
+          <h3>한진택배 협력 운영</h3>
+          <p>구미·김천·성주·상주 기업 화물과 중·대형 박스 계약택배에 최적화된 안정적 집하 라인을 운영합니다.</p>
+          <ul class="partner-list">
+            <li>정기 방문 픽업 및 대량 출고 전담 배차</li>
+            <li>물량 구간별 합리적인 계약 단가 제안</li>
+            <li>전자상거래·제조업체 맞춤형 정산 지원</li>
+          </ul>
+        </article>
+        <article class="partner-card cj">
+          <h3>CJ대한통운 협력 운영</h3>
+          <p>전국 빠른 간선 네트워크와 네이버 N도착보장 물량 대응에 강한 CJ대한통운 협력 집하 서비스를 제공합니다.</p>
+          <ul class="partner-list">
+            <li>네이버 N도착보장 출고 마감 시간 준수</li>
+            <li>소형~대형 이커머스 풀필먼트 연계</li>
+            <li>반품·교환 회수 관리 원스톱 지원</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid-4">
+        <div class="feature-box">
+          <div class="f-num">01</div>
+          <h4>기업·계약택배</h4>
+          <p>월 발송량과 박스 규격에 따른 맞춤 단가 설계</p>
+        </div>
+        <div class="feature-box">
+          <div class="f-num">02</div>
+          <h4>N도착보장 집하</h4>
+          <p>정확한 마감 대응과 안정적인 익일 배송 연계</p>
+        </div>
+        <div class="feature-box">
+          <div class="f-num">03</div>
+          <h4>3PL 물류대행</h4>
+          <p>입고·보관·피킹·포장·출고 원스톱 처리</p>
+        </div>
+        <div class="feature-box">
+          <div class="f-num">04</div>
+          <h4>전담 상담 관리</h4>
+          <p>운송장·사고·회수 이슈를 빠르게 소통하는 전담 창구</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 구미·김천·성주·상주 집하 안내 -->
+    <section class="section-card" id="regions">
+      <span class="section-eyebrow">영남권 핵심 커버리지</span>
+      <h2 class="section-title">구미 · 김천 · 성주 · 상주 집하 안내</h2>
+      <p class="section-desc">지역을 눌러 주요 집하 권역과 지원 서비스를 확인해 보세요.</p>
+
+      <div class="region-tabs" role="tablist" aria-label="집하 지역 선택" id="regionTabs"></div>
+      <div class="region-panel" id="regionPanel"></div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong style="color:var(--text-main); font-size:0.95rem;" id="footerBrand">택배365.com</strong>
+        <div id="footerAddress" style="margin-top:4px;">경북 구미시 상모로9길 28 | 영남권 최대 기업택배·계약택배·3PL 집하전문점</div>
+        <div style="margin-top:3px; color:var(--text-muted); font-size:0.78rem;">구미택배 · 김천택배 · 성주택배 · 상주택배 · 한진택배 · CJ대한통운 협력 운영</div>
+      </div>
+      <div class="footer-contact">
+        <a id="footerPhoneLink" href="tel:054-465-3650" class="footer-chip">📞 <span id="footerPhoneText">054-465-3650</span></a>
+        <button type="button" id="copyAddrBtn" class="footer-chip">📍 주소 복사</button>
+        <a href="https://www.xn--365-h50n604f.com/" target="_blank" rel="noopener noreferrer" class="footer-chip">🌐 기존 홈페이지 보기</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FIXED BOTTOM LARGE CTA BUTTON ===== -->
+  <div class="fixed-cta-bar">
+    <button type="button" class="fixed-cta-btn" id="openConsultBtn">
+      <span class="cta-pill-tag">택배365</span>
+      <span>기업택배·계약택배 무료 상담 신청</span>
+    </button>
+  </div>
+
+  <!-- ===== CONSULTATION MODAL ===== -->
+  <div class="modal-backdrop" id="consultModal" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 id="consultTitle">무료 견적 · 상담 신청</h2>
+          <p>남겨주시면 담당자가 맞춤 단가를 빠르게 안내해 드립니다.</p>
+        </div>
+        <button type="button" class="modal-close" id="closeConsultBtn" aria-label="닫기">×</button>
+      </div>
+
+      <form id="consultForm">
+        <div class="form-group">
+          <label for="bizName">상호명 / 업체명 *</label>
+          <input type="text" id="bizName" class="form-control" placeholder="예: (주)구미커머스" required />
+        </div>
+
+        <div class="form-group">
+          <label for="bizPhone">연락처 *</label>
+          <input type="tel" id="bizPhone" class="form-control" placeholder="예: 010-1234-5678 또는 054-000-0000" required />
+        </div>
+
+        <div class="form-group">
+          <label for="monthlyVolume">월 평균 발송량 *</label>
+          <select id="monthlyVolume" class="form-control" required>
+            <option value="">발송량 구간을 선택해 주세요</option>
+            <option value="300건 미만">300건 미만</option>
+            <option value="300 ~ 1,000건">300 ~ 1,000건</option>
+            <option value="1,000 ~ 5,000건">1,000 ~ 5,000건</option>
+            <option value="5,000 ~ 20,000건">5,000 ~ 20,000건</option>
+            <option value="20,000건 이상 (대량·3PL)">20,000건 이상 (대량·3PL)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>희망 택배사 *</label>
+          <div class="radio-grid" id="carrierRadioGrid">
+            <label class="radio-card selected"><input type="radio" name="prefCarrier" value="한진택배·CJ 비교 상담" checked />둘 다 비교</label>
+            <label class="radio-card"><input type="radio" name="prefCarrier" value="한진택배" />한진택배</label>
+            <label class="radio-card"><input type="radio" name="prefCarrier" value="CJ대한통운" />CJ대한통운</label>
+            <label class="radio-card"><input type="radio" name="prefCarrier" value="N도착보장 / 3PL" />N도착보장·3PL</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="bizMemo">추가 문의 (선택)</label>
+          <input type="text" id="bizMemo" class="form-control" placeholder="예: 구미산단 출고, 박스 규격 중형 위주" />
+        </div>
+
+        <button type="submit" class="submit-consult-btn">상담 신청 완료하기</button>
+      </form>
+
+      <div id="consultSuccess" class="success-view" style="display:none;">
+        <div class="success-icon">✓</div>
+        <h3 style="margin:0 0 6px; font-size:1.25rem; font-weight:900;">상담 신청이 접수되었습니다</h3>
+        <p style="margin:0; font-size:0.88rem; color:var(--text-sub);">담당자가 확인 후 빠르게 연락드리겠습니다.</p>
+        <div class="summary-box" id="consultSummary"></div>
+        <p style="margin:0 0 14px; font-size:0.76rem; color:var(--text-muted);">
+          ※ 현재 화면은 프로토타입 미리보기입니다. 실제 서버 전송 연동 시 운영 담당자 알림과 연결됩니다.
+        </p>
+        <div style="display:flex; gap:8px;">
+          <a id="modalCallLink" href="tel:054-465-3650" class="submit-consult-btn" style="text-decoration:none; display:grid; place-items:center; background:var(--accent-navy); color:#fff;">바로 전화 연결</a>
+          <button type="button" id="resetConsultBtn" class="submit-consult-btn" style="background:#f3f4f6; color:var(--text-main);">닫기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       브랜드 설정 변수 (상호·연락처·주소·조회 URL 변경 시 이 영역만 수정)
+       ===================================================================== */
+    const SITE_CONFIG = {
+      brandName: "택배365.com",
+      phone: "054-465-3650",
+      address: "경북 구미시 상모로9길 28",
+      autoplayMs: 4500,
+      trackingUrls: {
+        hanjin: "https://www.hanjin.com/kor/CMS/DeliveryMgr/WaybillResult.do?mCode=MN038&schLang=KR&wblnumText2=",
+        cj: "https://www.cjlogistics.com/ko/tool/parcel/tracking?gnbInvcNo="
+      },
+      slides: [
+        {
+          badge: "맞춤 견적",
+          title: "기업택배·계약택배\n맞춤 단가 설계",
+          sub: "월 발송량과 박스 규격 기준 최적 운임 제안",
+          cardBg: "linear-gradient(135deg, #06341c 0%, #065f32 62%, #00a846 100%)",
+          particleColors: ["#34d399", "#86efac", "#03d14d", "#fef08a"],
+          decoSvg: `<svg viewBox="0 0 120 120" width="118" height="118" fill="none"><rect x="18" y="28" width="84" height="68" rx="16" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/><path d="M18 50h84M60 28v68" stroke="#6ee7b7" stroke-width="5"/><circle cx="88" cy="34" r="14" fill="#03d14d"/><path d="M82 34l4 4 8-8" stroke="#052e16" stroke-width="3" stroke-linecap="round"/></svg>`
+        },
+        {
+          badge: "협력 운영",
+          title: "한진택배·CJ대한통운\n듀얼 협력 네트워크",
+          sub: "상품 특성에 맞춘 안정적 집하와 빠른 간선 연계",
+          cardBg: "linear-gradient(135deg, #0b1b44 0%, #1d4ed8 65%, #3b82f6 100%)",
+          particleColors: ["#60a5fa", "#93c5fd", "#fca5a5", "#ffffff"],
+          decoSvg: `<svg viewBox="0 0 120 120" width="118" height="118" fill="none"><rect x="12" y="42" width="60" height="42" rx="8" fill="rgba(255,255,255,0.22)"/><path d="M72 52h22l14 16v16H72V52z" fill="rgba(255,255,255,0.34)"/><circle cx="34" cy="86" r="10" fill="#fff"/><circle cx="88" cy="86" r="10" fill="#fff"/></svg>`
+        },
+        {
+          badge: "네이버 특화",
+          title: "네이버 N도착보장\n집하 전문 시스템",
+          sub: "정시 출고 마감 준수와 높은 배송 품질 관리",
+          cardBg: "linear-gradient(135deg, #1b0a33 0%, #5b21b6 62%, #059669 100%)",
+          particleColors: ["#c084fc", "#4ade80", "#f472b6", "#fde047"],
+          decoSvg: `<svg viewBox="0 0 120 120" width="118" height="118" fill="none"><rect x="20" y="18" width="80" height="84" rx="20" fill="rgba(3,209,77,0.85)"/><path d="M40 82V38h14l26 30V38h14v44H80L54 52v30H40z" fill="#052e16"/></svg>`
+        },
+        {
+          badge: "풀필먼트",
+          title: "3PL 물류대행\n원스톱 출고 지원",
+          sub: "입고부터 보관·포장·발송까지 한 번에 해결",
+          cardBg: "linear-gradient(135deg, #071929 0%, #0e7490 65%, #06b6d4 100%)",
+          particleColors: ["#22d3ee", "#a5f3fc", "#38bdf8", "#ffffff"],
+          decoSvg: `<svg viewBox="0 0 120 120" width="118" height="118" fill="none"><rect x="18" y="20" width="38" height="36" rx="8" fill="rgba(255,255,255,0.28)"/><rect x="64" y="20" width="38" height="36" rx="8" fill="rgba(34,211,238,0.55)"/><rect x="18" y="64" width="38" height="36" rx="8" fill="rgba(34,211,238,0.45)"/><rect x="64" y="64" width="38" height="36" rx="8" fill="rgba(255,255,255,0.24)"/></svg>`
+        },
+        {
+          badge: "영남권 최대",
+          title: "구미·김천·성주·상주\n당일 집하 출고",
+          sub: "경북 핵심 산업단지 및 농산물·기업 물류 대응",
+          cardBg: "linear-gradient(135deg, #161d30 0%, #9a3412 58%, #f97316 100%)",
+          particleColors: ["#fb923c", "#fdba74", "#fef08a", "#ffffff"],
+          decoSvg: `<svg viewBox="0 0 120 120" width="118" height="118" fill="none"><path d="M60 16c-19 0-34 15-34 34 0 24 34 56 34 56s34-32 34-56c0-19-15-34-34-34z" fill="rgba(255,255,255,0.26)" stroke="#fed7aa" stroke-width="3"/><circle cx="60" cy="50" r="13" fill="#fff"/></svg>`
+        }
+      ],
+      regions: [
+        {
+          name: "구미",
+          title: "구미 본점 · 산업단지 전담 집하",
+          desc: "상모로9길 본점을 중심으로 구미 국가산업단지, 쇼핑몰·제조기업의 대량 정기 수거 및 당일 출고를 신속히 처리합니다.",
+          tags: ["구미택배", "산단 기업택배", "당일 방문 수거", "본점 센터 직영"]
+        },
+        {
+          name: "김천",
+          title: "김천 혁신도시 · 기업·셀러 집하",
+          desc: "김천 산업단지 및 온라인 판매 사업자 물량을 안정적인 정시 스케줄로 픽업하여 한진·CJ 간선으로 빠르게 연계합니다.",
+          tags: ["김천택배", "혁신도시 픽업", "정기 계약 물량", "N도착보장 연계"]
+        },
+        {
+          name: "성주",
+          title: "성주 농산물 · 기업 물류 특화 집하",
+          desc: "계절별 성수기 물량 변동이 큰 신선·농산물 박스 및 제조기업 화물을 안정적인 배차와 합리적 계약 단가로 지원합니다.",
+          tags: ["성주택배", "성수기 대량 배차", "중·대형 박스 대응", "파손 예방 관리"]
+        },
+        {
+          name: "상주",
+          title: "상주 대량 계약 · 3PL 연계 집하",
+          desc: "상주 지역 특산물, 쇼핑몰 출고 물량과 원스톱 보관이 필요한 화주사를 위해 계약택배 및 3PL 물류대행을 함께 운영합니다.",
+          tags: ["상주택배", "대량 출고 맞춤 단가", "3PL 입고·포장", "회수·반품 관리"]
+        }
+      ]
+    };
+
+    /* ===== INIT BRAND TEXT ===== */
+    document.getElementById("footerBrand").textContent = SITE_CONFIG.brandName;
+    document.getElementById("footerAddress").textContent = `${SITE_CONFIG.address} | 영남권 최대 기업택배·계약택배·3PL 집하전문점`;
+    document.getElementById("footerPhoneText").textContent = SITE_CONFIG.phone;
+    document.getElementById("footerPhoneLink").href = `tel:${SITE_CONFIG.phone}`;
+    document.getElementById("topCallLink").href = `tel:${SITE_CONFIG.phone}`;
+    document.getElementById("modalCallLink").href = `tel:${SITE_CONFIG.phone}`;
+
+    /* ===== TOAST HELPER ===== */
+    const toastEl = document.getElementById("toast");
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast(successMsg); } catch (e) { showToast("복사에 실패했습니다."); }
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById("shareBtn").addEventListener("click", () => copyText(window.location.href, "페이지 링크가 복사되었습니다."));
+    document.getElementById("copyAddrBtn").addEventListener("click", () => copyText(SITE_CONFIG.address, `주소가 복사되었습니다: ${SITE_CONFIG.address}`));
+
+    /* ===== CAROUSEL + 3D STAGE SYNC ===== */
+    const track = document.getElementById("carouselTrack");
+    const viewport = document.getElementById("carouselViewport");
+    const counterEl = document.getElementById("slideCounter");
+    const playToggleBtn = document.getElementById("playToggleBtn");
+    const bgLayers = Array.from(document.querySelectorAll(".hero-bg-layer"));
+    const scenes = Array.from(document.querySelectorAll(".scene-3d"));
+    const stageRig = document.getElementById("stageRig");
+
+    let currentIndex = 0;
+    let isPlaying = true;
+    let autoTimer = null;
+    let dragOffset = 0;
+    let isDragging = false;
+    let startX = 0;
+
+    SITE_CONFIG.slides.forEach((slide, idx) => {
+      const card = document.createElement("article");
+      card.className = "promo-card" + (idx === 0 ? " active" : "");
+      card.style.background = slide.cardBg;
+      card.dataset.index = String(idx);
+      card.innerHTML = `
+        <div class="card-copy">
+          <span class="card-badge">${slide.badge}</span>
+          <h3 class="card-title">${slide.title.replace(/\n/g, "<br>")}</h3>
+          <p class="card-sub">${slide.sub}</p>
+        </div>
+        <div class="card-deco">${slide.decoSvg}</div>
+      `;
+      card.addEventListener("click", () => {
+        if (Math.abs(dragOffset) > 8) return;
+        if (idx === currentIndex) {
+          openConsultModal();
+        } else {
+          goToSlide(idx);
+          restartAutoplay();
+        }
+      });
+      track.appendChild(card);
+    });
+
+    const cards = Array.from(track.querySelectorAll(".promo-card"));
+
+    function getCardStep() {
+      if (!cards.length) return 314;
+      const gap = 14;
+      return cards[0].getBoundingClientRect().width + gap;
+    }
+
+    function updateCarousel(animate = true) {
+      const step = getCardStep();
+      track.style.transition = animate ? "transform 0.55s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
+      track.style.transform = `translate3d(${-currentIndex * step + dragOffset}px, 0, 0)`;
+      cards.forEach((c, i) => c.classList.toggle("active", i === currentIndex));
+      bgLayers.forEach((b, i) => b.classList.toggle("active", i === currentIndex));
+      scenes.forEach((s, i) => s.classList.toggle("active", i === currentIndex));
+      counterEl.textContent = `${currentIndex + 1}/${SITE_CONFIG.slides.length}`;
+      setParticlePalette(SITE_CONFIG.slides[currentIndex].particleColors);
+    }
+
+    function goToSlide(idx) {
+      const total = SITE_CONFIG.slides.length;
+      currentIndex = ((idx % total) + total) % total;
+      dragOffset = 0;
+      updateCarousel(true);
+    }
+
+    function startAutoplay() {
+      stopAutoplay();
+      if (!isPlaying) return;
+      autoTimer = setInterval(() => goToSlide(currentIndex + 1), SITE_CONFIG.autoplayMs);
+    }
+    function stopAutoplay() {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+      }
+    }
+    function restartAutoplay() {
+      if (isPlaying) startAutoplay();
+    }
+
+    playToggleBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      isPlaying = !isPlaying;
+      playToggleBtn.textContent = isPlaying ? "❚❚" : "▶";
+      playToggleBtn.setAttribute("aria-label", isPlaying ? "자동 재생 일시정지" : "자동 재생 시작");
+      if (isPlaying) startAutoplay(); else stopAutoplay();
+    });
+
+    document.getElementById("prevSlideBtn").addEventListener("click", () => { goToSlide(currentIndex - 1); restartAutoplay(); });
+    document.getElementById("nextSlideBtn").addEventListener("click", () => { goToSlide(currentIndex + 1); restartAutoplay(); });
+
+    // Pointer swipe / drag
+    viewport.addEventListener("pointerdown", (e) => {
+      isDragging = true;
+      startX = e.clientX;
+      dragOffset = 0;
+    });
+    window.addEventListener("pointermove", (e) => {
+      if (isDragging) {
+        dragOffset = e.clientX - startX;
+        updateCarousel(false);
+      }
+      // Subtle 3D mouse parallax on hero
+      const heroRect = document.getElementById("hero").getBoundingClientRect();
+      if (e.clientY >= heroRect.top && e.clientY <= heroRect.bottom) {
+        const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+        const ny = ((e.clientY - heroRect.top) / heroRect.height - 0.5) * 2;
+        stageRig.style.transform = `rotateY(${nx * 11}deg) rotateX(${-ny * 8}deg)`;
+      }
+    });
+    window.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      if (dragOffset < -45) {
+        goToSlide(currentIndex + 1);
+      } else if (dragOffset > 45) {
+        goToSlide(currentIndex - 1);
+      } else {
+        dragOffset = 0;
+        updateCarousel(true);
+      }
+      restartAutoplay();
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (document.getElementById("consultModal").classList.contains("open")) {
+        if (e.key === "Escape") closeConsultModal();
+        return;
+      }
+      if (e.key === "ArrowRight") { goToSlide(currentIndex + 1); restartAutoplay(); }
+      if (e.key === "ArrowLeft") { goToSlide(currentIndex - 1); restartAutoplay(); }
+    });
+
+    window.addEventListener("resize", () => {
+      resizeCanvas();
+      updateCarousel(false);
+    });
+
+    /* ===== 60FPS CANVAS PARTICLE & LIGHT-STREAM ENGINE ===== */
+    const canvas = document.getElementById("heroCanvas");
+    const ctx = canvas.getContext("2d");
+    let width = 0, height = 0, dpr = 1;
+    let activeColors = SITE_CONFIG.slides[0].particleColors;
+    const particles = [];
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      width = rect.width;
+      height = rect.height;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.max(1, Math.floor(width * dpr));
+      canvas.height = Math.max(1, Math.floor(height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function setParticlePalette(colors) {
+      activeColors = colors;
+      particles.forEach((p, idx) => {
+        p.color = colors[idx % colors.length];
+      });
+    }
+
+    function initParticles() {
+      particles.length = 0;
+      const count = 42;
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * (width || 800),
+          y: Math.random() * (height || 600),
+          size: 3 + Math.random() * 8,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: -0.25 - Math.random() * 0.65,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.04,
+          alpha: 0.18 + Math.random() * 0.55,
+          shape: i % 3, // 0: rounded square, 1: confetti bar, 2: circle glow
+          color: activeColors[i % activeColors.length]
+        });
+      }
+    }
+
+    let rafId = null;
+    function renderCanvas(ts) {
+      ctx.clearRect(0, 0, width, height);
+
+      // Subtle sweeping light streak
+      const grad = ctx.createLinearGradient(0, height * 0.1, width, height * 0.7);
+      const pulse = 0.06 + Math.sin(ts * 0.0012) * 0.03;
+      grad.addColorStop(0, "rgba(255,255,255,0)");
+      grad.addColorStop(0.5, `rgba(255,255,255,${pulse})`);
+      grad.addColorStop(1, "rgba(255,255,255,0)");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, width, height);
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vrot;
+
+        if (p.y < -20) {
+          p.y = height + 20;
+          p.x = Math.random() * width;
+        }
+        if (p.x < -20) p.x = width + 20;
+        if (p.x > width + 20) p.x = -20;
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.globalAlpha = p.alpha;
+        ctx.fillStyle = p.color;
+
+        if (p.shape === 0) {
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
+        } else if (p.shape === 1) {
+          ctx.fillRect(-p.size * 0.85, -p.size * 0.24, p.size * 1.7, p.size * 0.48);
+        } else {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size * 0.42, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+      rafId = requestAnimationFrame(renderCanvas);
+    }
+
+    resizeCanvas();
+    initParticles();
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(renderCanvas);
+    updateCarousel(false);
+    startAutoplay();
+
+    /* ===== TRACKING WIDGET ===== */
+    let selectedCarrier = "hanjin";
+    const carrierTabs = Array.from(document.querySelectorAll(".carrier-tab"));
+    const trackingHint = document.getElementById("trackingHint");
+    const trackingInput = document.getElementById("trackingInput");
+
+    carrierTabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedCarrier = btn.dataset.carrier;
+        carrierTabs.forEach((b) => {
+          const isAct = b === btn;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-selected", String(isAct));
+        });
+        trackingHint.textContent = selectedCarrier === "hanjin"
+          ? "선택된 조회 경로: 한진택배 공식 배송조회 (wblnumText2=)"
+          : "선택된 조회 경로: CJ대한통운 공식 배송조회 (gnbInvcNo=)";
+      });
+    });
+
+    document.getElementById("trackingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const cleaned = trackingInput.value.replace(/[^0-9]/g, "");
+      if (cleaned.length < 8) {
+        showToast("운송장 번호 숫자(8자리 이상)를 입력해 주세요.");
+        trackingInput.focus();
+        return;
+      }
+      const targetUrl = SITE_CONFIG.trackingUrls[selectedCarrier] + encodeURIComponent(cleaned);
+      window.open(targetUrl, "_blank", "noopener,noreferrer");
+      showToast(`${selectedCarrier === "hanjin" ? "한진택배" : "CJ대한통운"} 공식 조회 새 탭을 열었습니다.`);
+    });
+
+    /* ===== REGION TABS ===== */
+    const regionTabs = document.getElementById("regionTabs");
+    const regionPanel = document.getElementById("regionPanel");
+
+    function renderRegion(index) {
+      const r = SITE_CONFIG.regions[index];
+      Array.from(regionTabs.children).forEach((b, i) => b.classList.toggle("active", i === index));
+      regionPanel.innerHTML = `
+        <h3>${r.title}</h3>
+        <p>${r.desc}</p>
+        <div class="region-tags">${r.tags.map((t) => `<span>#${t}</span>`).join("")}</div>
+      `;
+    }
+
+    SITE_CONFIG.regions.forEach((r, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "region-btn" + (idx === 0 ? " active" : "");
+      btn.textContent = `${r.name} 집하`;
+      btn.addEventListener("click", () => renderRegion(idx));
+      regionTabs.appendChild(btn);
+    });
+    renderRegion(0);
+
+    /* ===== CONSULTATION MODAL ===== */
+    const consultModal = document.getElementById("consultModal");
+    const consultForm = document.getElementById("consultForm");
+    const consultSuccess = document.getElementById("consultSuccess");
+    const consultSummary = document.getElementById("consultSummary");
+    const bizPhoneInput = document.getElementById("bizPhone");
+
+    function openConsultModal() {
+      consultModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+    function closeConsultModal() {
+      consultModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("openConsultBtn").addEventListener("click", openConsultModal);
+    document.getElementById("closeConsultBtn").addEventListener("click", closeConsultModal);
+    document.getElementById("resetConsultBtn").addEventListener("click", () => {
+      closeConsultModal();
+      consultForm.reset();
+      consultForm.style.display = "block";
+      consultSuccess.style.display = "none";
+      updateRadioStyles();
+    });
+    consultModal.addEventListener("click", (e) => {
+      if (e.target === consultModal) closeConsultModal();
+    });
+
+    // Carrier radio cards highlight
+    const radioCards = Array.from(document.querySelectorAll(".radio-card"));
+    function updateRadioStyles() {
+      radioCards.forEach((card) => {
+        const input = card.querySelector("input");
+        card.classList.toggle("selected", input.checked);
+      });
+    }
+    radioCards.forEach((card) => card.addEventListener("click", () => setTimeout(updateRadioStyles, 0)));
+
+    // Auto phone hyphen formatting
+    bizPhoneInput.addEventListener("input", () => {
+      const digits = bizPhoneInput.value.replace(/[^0-9]/g, "").slice(0, 11);
+      if (digits.length < 4) bizPhoneInput.value = digits;
+      else if (digits.length < 8) bizPhoneInput.value = `${digits.slice(0, 3)}-${digits.slice(3)}`;
+      else bizPhoneInput.value = `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7)}`;
+    });
+
+    consultForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const bizName = document.getElementById("bizName").value.trim();
+      const phone = bizPhoneInput.value.trim();
+      const volume = document.getElementById("monthlyVolume").value;
+      const carrier = document.querySelector('input[name="prefCarrier"]:checked')?.value || "한진택배·CJ 비교 상담";
+      const memo = document.getElementById("bizMemo").value.trim() || "없음";
+
+      if (!bizName || !phone || !volume) {
+        showToast("필수 항목을 입력해 주세요.");
+        return;
+      }
+
+      consultSummary.innerHTML = `
+        <div class="summary-row"><span>상호명</span><strong>${bizName}</strong></div>
+        <div class="summary-row"><span>연락처</span><strong>${phone}</strong></div>
+        <div class="summary-row"><span>월 발송량</span><strong>${volume}</strong></div>
+        <div class="summary-row"><span>희망 택배사</span><strong>${carrier}</strong></div>
+        <div class="summary-row"><span>추가 문의</span><strong>${memo}</strong></div>
+      `;
+      consultForm.style.display = "none";
+      consultSuccess.style.display = "block";
+      showToast("무료 상담 신청이 접수되었습니다.");
+    });
+  </script>
+</body>
+</html>
