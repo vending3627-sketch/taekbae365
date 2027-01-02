@@ -1,0 +1,1 @@
+(()=>{const clean=()=>{const root=document.querySelector('#safe-intro')?.shadowRoot;if(!root)return;root.querySelectorAll('.safe-top button').forEach(button=>{if(button.textContent.trim()==='기존 홈페이지 보기 ↗')button.remove()})};clean();new MutationObserver(clean).observe(document.documentElement,{childList:true,subtree:true})})();
